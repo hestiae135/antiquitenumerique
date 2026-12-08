@@ -1,5 +1,5 @@
 # antiquitenumerique
-***La documentation d’un jeu de données doit être suffisante pour permettre à n’importe quel réutilisateur de comprendre et d’évaluer sa qualité. Le README fournit des informations complémentaires et accessibles lorsqu’elles ne sont pas déjà mises à disposition dans les métadonnées du jeu de données, dans les métadonnées des fichiers, et/ou dans des fichiers associés, ou des fichiers accessibles à long terme sur des services d’hébergement (entrepôt de fichiers ou publication). Dans ce dernier cas, nous vous prions d’inclure les URLs des documents en question ou leurs références***>
+
 Modèle de Fichier RDG README --- Général --- Version: 0.1 (2022-11-22) 
 
 Ce fichier README a été généré le [2026-12-08] par [Marianne Ollivier].
