@@ -1,4 +1,4 @@
-# Prompt pour le fichir *Analyse du corpus* #
+# Prompt pour le fichier *Analyse du corpus* #
 - Mistral large 4
 - skill : deep research
 - date : 15/12/2026
