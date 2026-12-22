@@ -43,6 +43,7 @@ compléter
 - Journal : date au format `AAAA-MM-JJ.md`.
 
 ## Arborescence/plan de classement des fichiers :
+```
 antiquitenumerique/
 ├── README.md
 ├── data/
