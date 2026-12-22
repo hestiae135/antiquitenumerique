@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-stylesheet type="text/css" href="null"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>De cultu feminarum</title>
+                <author>Tertullien</author>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Marianne Ollivier</publisher>
+                <pubPlace>Lyon</pubPlace>
+                <date>2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="editions">
+                    <title>La Toilette des femmes </title>
+                    <respStmt>
+                        <resp>édition</resp>
+                        <persName>M. Turcan, </persName>
+                    </respStmt>
+                    <publisher>Cerf</publisher>
+                    <date>1971 </date>
+                    <series><title>Sources Chrétiennes</title></series>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="section">
+                <head type="title_section">Extrait 1, p.44-47</head>
+                <p xml:lang="la">In doloribus et anxietatibus paris, <emph>mulier</emph>, et ad
+                        <emph>uirum</emph> tuum <emph>conuersio</emph> tua et ille dominatur tui :
+                    et <persName>Euam</persName> esse nescis ? 2. Viuit sententia Dei super sexum
+                    istum in hoc saeculo : uiuat et reatus necesse est. Tu es diaboli ianua ; tu es
+                    arboris illius resignatrix ; tu es diuinae legis prima desertrix ; tu es quae
+                    eum suasisti, quem aggredi non ualuit ; tu imaginem Dei, hominem, tam facile
+                    elisisti ; propter tuum meritum, id est mortem, etiam <emph>filius</emph> Dei
+                    mori habuit : et adornari tibi in mente est super pelliceas tuas tunicas ? </p>
+                <p xml:lang="fr">Tu enfantes dans les douleurs et les angoisses, femme ; tu subis
+                    l'attirance de ton mari et il est ton maître. Et tu ignores qu'Ève, c'est toi ?
+                    2. Elle vit encore en ce monde, la sentence de Dieu contre ton sexe. Vis donc,
+                    il faut, en accusée. C'est toi la porte du diable ; c'est toi qui as brisé le
+                    sceau de l'Arbre ; c'est toi qui le premier as déserté la loi divine ; c'est toi
+                    qui as circonvenu celui auquel le diable n'a pas pu s'attaquer ; c'est toi qui
+                    es venue à bout si aisément de l'homme, l'image de Dieu. C'est ton salaire, la
+                    mort, qui a valu la mort même au Fils de Dieu. Et tu as la pensée de couvrir
+                    d'ornements tes tuniques de peau ? </p>
+            </div>
+            <div type="section">
+                <head type="title_section">Extrait 2, p.110-113</head>
+                <p xml:lang="la">Quasi gentilibus dicam, gentili et communi omnium praecepto
+                    alloquens uos : solis <emph>maritis</emph> uestris placere debetis. In tantum
+                    autem placebitis eis in quantum alteris placere non curaueritis. Securae estote,
+                    benedictae, uxor nulla deformis est <emph>marito</emph> suo ; satis placuit cum
+                    electa est seu moribus seu forma commendata. Ne quae uestrum putent si
+                    temperauerint a compositione sui, odium et auersionem <emph>maritorum</emph>
+                    prosecuturam. Omnis <emph>maritus</emph> castitatis exactor est ; formam uero
+                    fidelis non expectat quia non isdem bonis quae gentiles bona putant capimur ;
+                    infidelis contra etiam suspectam habet, uel propter illam sceleratam in nos
+                    opinionem gentilium. Cui ergo pulchritudinem tuam nutrias ? Si fideli, non
+                    exigit ; si gentili, non credit. Quid gestias aut suspecto aut non desideranti
+                    placere ?</p>
+                <p xml:lang="fr">Je vous dirai comme à des païennes, usant pour vous parler d'une
+                    règle commune aux païens et à tous : « Vous ne devez plaire qu'à votre mari. »
+                    Or, vous lui plairez dans la mesure où vous n'aurez pas le souci de plaire à
+                    d'autres. Soyez tranquilles, mes bénies, il n'y a pas d'épouse laide aux yeux de
+                    son mari : elle a bien su plaire quand son caractère ou sa beauté l'ont fait
+                    choisir. Qu'aucune de vous n'aille penser qu'en réduisant ses ajustements, elle
+                    se rendra odieuse ou importune à son mari. 2. Un mari exige toujours le tribut
+                    de la chasteté, mais il ne souhaite pas la beauté quand il est chrétien, car ce
+                    qui est un avantage au regard des païens ne nous séduit pas comme eux, et s'il
+                    n'est pas chrétien, elle lui est même suspecte, ne fût-ce qu'à cause des
+                    scélératesses que nous prêtent les païens. Pour qui donc soigner ta beauté ?
+                    Pour un chrétien ? Il n'y tient pas ; pour un païen ? Il s'en méfie. A quoi bon
+                    t'ingénier à plaire pour rencontrer des soupçons ou l'indifférence ?</p>
+            </div>
+            <div type="section">
+                <head type="title_section">Extrait 3, p.110-113</head>
+                <p xml:lang="la">1 Illum etiam mitissimum patrem non tacebo, qui prodigum <emph>filium</emph>
+                    reuocat, et post inopiam paenitentem libens suscipit, immolat uitulum
+                    praeopimum, conuiuio gaudium suum exornat; quidni? <emph>filium</emph> enim inuenerat. quem
+                    amiserat, cariorem senserat, quem lucri fecerat. Quis ille nobis intellegendus
+                    <emph>pater</emph>? Deus scilicet; tam <emph>pater</emph> nemo, tam pius nemo. Is ergo te filium suum,
+                    etsi acceptum ab eo prodegeris, etsi nudus redietis, recipiet, so quia redisti,
+                    magisque de regressu tuo, quam de alterius sobrietate laetabitur, sed si
+                    paeniteas ex animo, si famem tuam cum saturitate mercenariorum <emph>paternorum</emph>
+                    compares, si porcos immundum relinquas pecus, si <emph>patrem</emph> repetas ue! offensum,
+                    Deliqui, dicens, <emph>pater</emph>, nec dignus ego iam uocari tuus.</p>
+                <p xml:lang="fr">Je ne passerai pas sous silence ce père si tendre, qui rappelle son
+                    fls prodigue et qui l'accueille avec joie quand il fait pénitence après avoir
+                    connu la pénurie; il immole le veau gras, il célèbre sa joie par un festin.
+                    Pourquoi pas? Il avait retrouvé le fils qu'il avait perdu; il l'avait senti plus
+                    cher, pour l'avoir regagne. Qui devons-nous reconnaître en ce père? Dieu,
+                    evidemment: personne n'est père comme lui, personne n'est bienveillant comme
+                    lui. Cest pourquoi, toi qui es son fils, même si tu as gaspillé ce que tu as
+                    reçu de lui, même si tu reviens nu, il t'accueillera, parce que tu es revenu, et
+                    il se réjouira de ton retour plus que de la sagesse de son autre fils, mais à
+                    condition que tu fasses pénitence du fond du cœur, que tu compares ta faim avec
+                    l'abondance dont jouissent les journaliers de ton père, que tu abandonnes les
+                    porcs, immonde troupeau, que tu retournes auprès de ton père, même si tu l'as
+                    offensé, pour lui dire : "Mon père, j'ai péche, et ie ne suis plus digne d'etre
+                    appele ton fils ."</p>
+            </div>
+        </body>
+    </text>
+</TEI>
