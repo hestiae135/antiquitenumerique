@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>De zelo et livore</title>
+                <author>Cyprien de Carthage</author>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Marianne Ollivier</publisher>
+                <pubPlace>Lyon</pubPlace>
+                <date>2026</date>
+                <availability status="free">
+                    <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/"/>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="editions">
+                    <title>De zelo et livore</title>
+                    <date>v.246</date>
+                    <respStmt>
+                        <resp>La Jalousie et l'Envie </resp>
+                        <persName>M. Poirier </persName>
+                    </respStmt>
+                    <pubPlace>Paris</pubPlace>
+                    <publisher>Les Éditions du Cerf</publisher>
+                    <date>1978</date>
+                    <series><title>Sources chrétiennes</title><biblScope>637</biblScope></series>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="section">
+                <head type="title_section">Extrait 1, p. 74-75</head>
+                <p xml:lang="la">Et quod <persName>Ioseph</persName>
+                    <emph>fratres</emph> sui uendiderunt, causa uendendi de aemulatione descenti :
+                    postquam id quod sibi in uisionibus prosperum fuerat ostensum simpliciter ut
+                        <emph>fratibus</emph>
+                    <emph>frater</emph> exposuit, in inuidiam maliuolus animus erupit. (...) Hinc
+                    denique nouae <emph>fraternitatis</emph> prima odia, hinc
+                        <emph>parricidia</emph> nefanda coeperunt, dum <persName>Abel</persName>
+                    iustum <persName>Cain</persName> zelar iniustus, dum bonum malus inuidia et
+                    liuore persequitur. </p>
+                <p xml:lang="fr">Et si ses frères ont vendu Joseph, ce qui motiva cette vente
+                    découla de leur rivalité avec lui : après qu'il eut dans sa simplicité, en frère
+                    parlant à des frères raconté la propérité qui lui avait été annoncée dans ses
+                    visions, l'hostilité jaillit de leur coeur malveillant. (…) De là naquirent les
+                    premières haines entre les frères, de là les assassinats abominables, quand Cain
+                    jalousait injustement Abel qui était juste, et que le mauvais poursuivait le bon
+                    de son envie et de son ressentiment. </p>
+            </div>
+            <div type="section">
+                <head type="title_section">Extrait 2, p. 78-81</head>
+                <p xml:lang="la">Hinc dominicae pacis uinculum rumpitur,
+                    hinc caritas <emph>fraterna</emph> uiolatur, hinc <emph>adulteratur</emph> ueritas, unitas scinditur, ad
+                    haereses atque ad schismata prosilitur, dum obtrectatur sacerdotibus, dum
+                    episcopis inuidetur, dum qui aut queritur non se potius ordinatum aut dedignatur
+                    alterum ferre praepositum. </p>
+                <p xml:lang="fr">Alors le lien de la paix du Seigneur est rompu, alors l'affection
+                    entre frères est mise à mal, alors la vérité est falsifiée, l'unité est brisée,
+                    on se jette dans les dissidences et les schismes, quand on dénigre ceux qui sont
+                    revêtus du sacerdoce, qu'on veut du mal aux évêques, qu'on se plaint de n'avoir
+                    pas été préféré pour l'ordination que l'on refuse de supporter un autre à la
+                    tête de la communauté.</p>
+            </div>
+        </body>
+    </text>
+</TEI>
