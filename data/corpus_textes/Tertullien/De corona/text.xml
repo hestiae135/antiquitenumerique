@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-stylesheet type="text/css" href="null"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>De corona</title>
+                <author>Tertullien</author>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Marianne Ollivier</publisher>
+                <pubPlace>Lyon</pubPlace>
+                <date>2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="editions">
+                    <title>De corona</title>
+                    <respStmt>
+                        <resp>traduction</resp>
+                        <persName>M. Charpentier</persName>
+                    </respStmt>
+                    <date>1844</date>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="section">
+                <head type="title_section">Extrait 1</head>
+                <p xml:lang="la">Apud Iudaeos tam sollemne est <emph>feminis</emph> eorum uelamen capitis ut inde
+                    noscantur. Quaero legem, apostolum differo. Si <persName>Rebecca</persName> conspecto procul <emph>sponso</emph>
+                    uelamen inuasit, priuatus <emph>pudor</emph> legem facere non potuit, aut, causae suae
+                    fecerit, tegantur <emph>uirgines</emph> solae, et hoc <emph>nuptum</emph> uenientes, nec antequam
+                    cognouerint <emph>sponsos</emph>. Si et <persName>Susanna</persName> in iudicio reuelata argumentum uelandi
+                    praestat, possum dicere : « Et hic uelamen arbitrii fuit.» Rea uenerat,
+                    erubescens de infamia sua, merito abscondens decorem, uel quia timens iam
+                    placere. Ceterum in stadio <emph>mariti</emph> non putem uelatam deambulasse quae placuit.
+                    Fuerit nunc uelata semper, in ipsa quoque legem habitus requiro uel in quacumque
+                    alia. Si legem nusquam reperio, sequitur ut traditio consuetudini morem hunc
+                    dederit, habiturum quandoque apostoli auctoritatem ex interpretatione rationis.
+                    His igitur exemplis renuntiatum erit posse etiam non scriptam traditionem in
+                    obseruatione defendi, confirmatam consuetudine, idonea teste probatae tunc
+                    traditionis ex perseuerantia obseruationis. </p>
+                <p xml:lang="fr">Parmi les Juifs, c’est assez/tellement habituels que leurs femmes
+                    porte le voile / d’avoir la tête voilée, qu’elles en sont connues pour cela.
+                    J'en demande/Je cherche / j’instruis par la loi, (et) remet à plus tard
+                    l’apôtre. Si Rébecca, à la vue de son fiancé au loin, leva son voile, sa pudeur
+                    privée/et son intimité ne peut faire loi, ou bien, c’est fait pour sa propre
+                    cause, que seulement les vierges se couvrent, et se rendent au mariage, pas
+                    avant d'avoir reconnu leurs fiancés. Si Susanne, dont l’argument a été révélé
+                    dans le jugement, a apporté des preuves (du voile) qu’elle a été voilée, je peux
+                    dire : « Voici un voile par choix/ qu'elle prit le voile de son propre mouvement
+                    ». Elle était venue coupable/accusée, rougissant de son infamie, cachant à juste
+                    titre sa beauté, ou parce qu'elle craignait de plaire. Au reste, je ne crois pas
+                    aisément qu'aux portiques de son mari, elle se promenât voilée, puisqu'elle
+                    agréa. Désormais qu’elle ait été toujours cachée par son voile, j’exige que soit
+                    soumise à la même loi, soit en elle ou en autre quelconque. Si/Et que je n'en
+                    trouve en aucune part de l'Écriture, il s'ensuit donc que c'est la tradition qui
+                    a donné à la coutume cet usage et façon, qui doit prendre quelquefois l'autorité
+                    de l'apôtre, par l'interprétation qu'il a fait de sa raison. Donc par ces
+                    exemples il sera manifeste : qu'une tradition non écrite et confirmée par la
+                    coutume se peut défendre et qu'on en peut soutenir l'usage même, comme celle
+                    qui, par la persévérance et continuation de soi-même, est fidèle et idoine
+                    témoin que c'est une tradition approuvée. </p>
+            </div>
+        </body>
+    </text>
+</TEI>
