@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>De Civitate Dei contra paganos</title>
+                <author>Augustin d’Hippone</author>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Marianne Ollivier</publisher>
+                <pubPlace>Lyon</pubPlace>
+                <date>2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="editions">
+                    <title>La Cité de Dieu</title>
+                    <respStmt>
+                        <resp>édition</resp>
+                        <persName>J. Perret, P. Labriolle</persName>
+                    </respStmt>
+                    <publisher>Classiques Garnier</publisher>
+                    <date>2025</date>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="section">
+                <head type="title_section">Liber XIV, Chapitre 23</head>
+                <p xml:lang="la">Et ideo illae <emph>nuptiae</emph> dignae felicitate paradisi, si
+                    peccatum non fuisset, et diligendam prolem gignerent et pudendam libidinem non
+                    haberent. Sed quomodo id fieri posset, nunc non est quo demonstretur exemplo.
+                    Nec ideo tamen incredibile debet videri etiam illud unum sine ista libidine
+                    voluntati potuisse servire, cui tot membra nunc serviunt. An vero manus et pedes
+                    movemus, cum volumus, ad ea, quae his membris agenda sunt, sine ullo renisu,
+                    tanta facilitate, quanta et in nobis et in aliis videmus, maxime in artificibus
+                    quorumque operum corporalium, ubi ad exercendam infirmiorem tardioremque naturam
+                    agilior accessit industria; et non credimus ad opus generationis
+                        <emph>filiorum</emph>, si libido non fuisset, quae peccato inoboedientiae
+                    retributa est, oboedienter hominibus ad voluntatis nutum similiter ut cetera
+                    potuisse illa membra servire? Nonne <persName>Cicero</persName> in libris de
+                    Republica, cum de imperiorum differentia disputaret et huius rei similitudinem
+                    ex natura hominis assumeret, ut <emph>filiis</emph> dixit imperari corporis
+                    membris propter oboediendi facilitatem; vitiosas vero animi partes ut servos
+                    asperiore imperio coherceri ? Et utique ordine naturali animus anteponitur
+                    corpori, et tamen ipse animus imperat corpori facilius quam sibi. Verum tamen
+                    haec libido, de qua nunc disserimus, eo magis erubescenda exstitit, quod animus
+                    in ea nec sibi efficaciter imperat, ut omnino non libeat, nec omnimodo corpori,
+                    ut pudenda membra voluntas potius quam libido commoveat; quod si ita esset,
+                    pudenda non essent. Nunc vero pudet animum resisti sibi a corpore, quod ei
+                    natura inferiore subiectum est. In aliis quippe affectionibus cum sibi resistit,
+                    ideo minus pudet, quia, cum a se ipso vincitur, ipse se vincit; etsi inordinate
+                    atque vitiose, quia ex his partibus, quae rationi subici debent, tamen a
+                    partibus suis ac per hoc, ut dictum est, a se ipso vincitur. Nam cum ordinate se
+                    animus vincit, ut irrationabiles motus eius menti rationique subdantur, si tamen
+                    et illa Deo subdita est, laudis atque virtutis est. Minus tamen pudet, cum sibi
+                    animus ex vitiosis suis partibus non obtemperat, quam cum ei corpus, quod
+                    alterum ab illo est atque infra illum est et cuius sine illo natura non vivit,
+                    volenti iubentique non cedit.. Sed cum alia membra retinentur voluntatis
+                    imperio, sine quibus illa, quae contra voluntatem libidine concitantur, id quod
+                    appetunt implere non possunt, <emph>pudicitia</emph> custoditur, non amissa, sed
+                    non permissa delectatione peccati. Hunc renisum, hanc repugnantiam, hanc
+                    voluntatis et libidinis rixam vel certe ad voluntatis sufficientiam libidinis
+                    indigentiam procul dubio, nisi culpabilis inoboedientia poenali inoboedientia
+                    plecteretur, in paradiso <emph>nuptiae</emph> non haberent, sed voluntati
+                    membra, ut cetera, ita cuncta servirent. Ita genitale arvum vas in hoc opus
+                    creatum seminaret, ut nunc terram manus, et quod modo de hac re nobis volentibus
+                    diligentius disputare verecundia resistit et compellit veniam honore praefato a
+                    pudicis auribus poscere, cur id fieret nulla causa esset, sed in omnia, quae de
+                    huiusmodi membris sensum cogitantis attingerent, sine ullo timore obscenitatis
+                    liber sermo ferretur, nec ipsa verba essent, quae vocarentur obscena, sed
+                    quidquid inde diceretur, tam honestum esset, quam de aliis cum loquimur corporis
+                    partibus. Quisquis ergo ad has litteras impudicus accedit, culpam refugiat, non
+                    naturam; facta denotet suae turpitudinis, non verba nostrae necessitatis; in
+                    quibus mihi facillime pudicus et religiosus lector vel auditor ignoscit, donec
+                    infidelitatem refellam, non de fide rerum inexpertarum, sed de sensu expertarum
+                    argumentantem. Legit enim haec sine offensione, qui non exhorret Apostolum
+                    horrenda <emph>feminarum</emph> flagitia reprehendentem, quae immutaverunt
+                    naturalem usum in eum usum, qui est contra naturam, praecipue quia nos non
+                    damnabilem obscenitatem nunc, sicut ille, commemoramus atque reprehendimus, sed
+                    in explicandis, quantum possumus, humanae generationis effectibus, verba tamen,
+                    sicut ille, obscena vitamus.</p>
+                <p xml:lang="fr">Ainsi, sans le péché, ces mariages, dignes de la félicité du
+                    paradis, eussent été exempts de toute concupiscence honteuse et féconds en
+                    aimables fruits. Comment cela eût-il pu se faire? Nous n’avons point d’exemple
+                    pour le montrer; et toutefois il n’y a rien d’incroyable à ce que la partie
+                    sexuelle eût obéi à la volonté, puisque tant d’autres parties du corps lui sont
+                    soumises. Si nous remuons les pieds et les mains et tous les autres membres du
+                    corps avec une facilité qui étonne, surtout chez les artisans en qui une
+                    heureuse industrie vient au secours de notre faible et lente nature, pourquoi,
+                    sans le secours de la concupiscence, fille du péché, n’eussions-nous pas trouvé
+                    dans les organes de la génération la même docilité? En parlant de la différence
+                    des gouvernements dans son ouvrage de la République 2, Cicéron ne dit-il pas que
+                    l’on commande aux membres du corps comme à des enfants, à cause de leur
+                    promptitude à obéir, mais que les parties vicieuses de l’âme sont comme des
+                    esclaves qu’il faut gourmander pour en venir à bout? Cependant, selon l’ordre
+                    naturel, l’esprit est plus excellent que le corps; ce qui n’empêche pas que
+                    l’esprit ne commande plus aisément au corps qu’à soi-même. Mais cette
+                    concupiscence dont je parle est d’autant plus honteuse que l’esprit n’y est
+                    absolument maître ni de soi-même, ni de son corps, et que c’est plutôt la
+                    concupiscence que la volonté qui le meut. Sans cela, nous n’aurions point sujet
+                    de rougir de ces sortes de mouvements; au lieu qu’il nous semble honteux de voir
+                    ce corps, qui naturellement devait être soumis à l’esprit, lui résister. Certes,
+                    la résistance que souffre l’esprit dans les autres passions est moins honteuse,
+                    puisqu’elle vient de lui-même, et qu’il est tout ensemble le vainqueur et le
+                    vaincu; et toutefois, il n’en est pas moins contraire à l’ordre que les parties
+                    de l’âme qui devraient être dociles à la raison lui fassent la loi. Quant aux
+                    victoires que l’esprit remporte sur soi-même en soumettant ses affections
+                    brutales et déréglées, elles lui sont glorieuses, pourvu qu’il soit lui-même
+                    soumis à Dieu. Mais enfin il est toujours vrai de dire qu’il y a moins de honte
+                    pour lui à être son propre vainqueur, de quelque manière que ce soit, que d’être
+                    vaincu par son propre corps, lequel, outre l’infériorité de sa nature, n’a de
+                    vie que ce que l’esprit lui en communique. La chasteté est sauve toutefois, tant
+                    que la volonté retient les autres membres sans lesquels ceux que la
+                    concupiscence excite en dépit de nous ne peuvent accomplir leur action. C’est
+                    cette résistance, c’est ce combat entre la concupiscence et la volonté qui
+                    n’auraient point eu lieu dans le paradis sans le péché; tous les membres du
+                    corps y eussent été entièrement soumis à l’esprit. Ainsi le champ de la
+                    génération 1 eût été ensemencé par les organes destinés à cette fin, de même que
+                    la terre reçoit les semences que la main y répand; et tandis qu’à cette heure la
+                    pudeur m’empêche de parler plus ouvertement de ces matières, et m’oblige de
+                    ménager les oreilles chastes, nous aurions pu en discourir librement dans le
+                    paradis, sans craindre de donner de mauvaises pensées; il n’y aurait point même
+                    eu de paroles déshonnêtes, et tout ce que nous aurions dit de ces parties aurait
+                    été aussi honnête que ce que nous disons des autres membres du corps. Si donc
+                    quelqu’un lit ceci avec des sentiments peu chastes, qu’il accuse la corruption
+                    de l’homme, et non sa nature; qu’il condamne l’impureté de son cœur, et non les
+                    paroles dont la nécessité nous oblige de nous servir et que les lecteurs chastes
+                    nous pardonneront aisément, jusqu’à ce que nous ayons terrassé l’infidélité sur
+                    le terrain où elle nous a conduit. Celui qui n’est point scandalisé d’entendre
+                    saint Paul parler de l’impudicité monstrueuse de ces femmes « qui changeaient
+                    l’usage qui est selon la nature en un autre qui est contre la nature 1 », lira
+                    tout ceci sans scandale, alors surtout que sans parler , comme fait saint Paul ,
+                    de cette abominable infamie , mais nous bornant à expliquer selon notre pouvoir
+                    ce qui se passe dans la génération des enfants, nous évitons, à son exemple,
+                    toutes les paroles déshonnêtes.</p>
+            </div>
+            <div type="section">
+                <head type="title_section">Liber XIX, Chapitre 14</head>
+                <p xml:lang="la">Iam vero quia duo praecipua praecepta, hoc est, dilectionem Dei et
+                    dilectionem proximi , docet magister Deus, in quibus tria invenit homo quae
+                    diligat, Deum, se ipsum et proximum, atque ille in se diligendo non errat, qui
+                    Deum diligit: consequens est, ut etiam proximo ad diligendum Deum consulat, quem
+                    iubetur sicut se ipsum diligere (sic <emph>uxori</emph>, sic
+                    <emph>filiis</emph>, sic domesticis, sic ceteris quibus potuerit hominibus), et
+                    ad hoc sibi a proximo, si forte indiget, consuli velit; ac per hoc erit pacatus,
+                    quantum in ipso est, omni homini pace hominum, id est, ordinata concordia, cuius
+                    hic ordo est, primum ut nulli noceat, deinde ut etiam prosit cui potuerit.
+                    Primitus ergo inest ei suorum cura; ad eos quippe habet opportuniorem
+                    facilioremque aditum consulendi, vel naturae ordine vel ipsius societatis
+                    humanae. Unde Apostolus dicit: Quisquis autem suis et maxime domesticis non
+                    providet, fidem denegat et est infideli deterior. Hinc itaque etiam pax
+                    domestica oritur, id est, ordinata imperandi oboediendique concordia
+                    cohabitantium. Imperant enim, qui consulunt; sicut <emph>vir</emph>
+                    <emph>uxori</emph>, <emph>parentes</emph>
+                    <emph>filiis</emph>, domini servis. Oboediunt autem quibus consulitur; sicut
+                        <emph>mulieres</emph>
+                    <emph>maritis</emph>, <emph>filii</emph>
+                    <emph>parentibus</emph>, servi dominis. Sed in domo iusti viventis ex fide et
+                    adhuc ab illa caelesti civitate peregrinantis, etiam qui imperant serviunt eis,
+                    quibus videntur imperare. Neque enim dominandi cupiditate imperant, sed officio
+                    consulendi, nec principandi superbia, sed providendi
+                    <emph>misericordia</emph>.</p>
+                <p xml:lang="fr">Et puisque ce divin maître enseigne deux choses principales,
+                    d’abord l’amour de Dieu, et puis l’amour du prochain où est renfermé l’amour de
+                    soi-même (lequel ne peut jamais égarer celui qui aime Dieu), il s’ensuit que
+                    chacun doit porter son prochain à aimer Dieu, pour obéir au précepte qui lui
+                    commande de l’aimer comme il s’aime lui-même. Il doit donc rendre cet office de
+                    charité à sa femme, à ses enfants, à ses domestiques et à tous les hommes,
+                    autant que possible, comme il doit vouloir que les autres le lui rendent, s’il
+                    en est besoin ; et ainsi il aura la paix avec tous, autant que cela dépendra de
+                    lui : j’entends une paix humaine, c’est-à-dire cette concorde bien réglée, dont
+                    la première loi est de ne faire tort à personne, et la seconde de faire du bien
+                    à qui l’on peut. En conséquence, l’homme commencera par prendre soin des siens ;
+                    car la nature et la société lui donnent auprès de ceux-là un accès plus facile
+                    et des moyens de secours plus opportuns. C’est ce qui fait dire à l’Apôtre, que
+                    « quiconque n’a pas soin des siens, et particulièrement de ceux de sa maison,
+                    est apostat et pire qu’un infidèle ». Voilà aussi d’où naît la paix domestique,
+                    c’est-à-dire la bonne intelligence entre ceux qui commandent et ceux qui
+                    obéissent dans une maison. Ceux-là y commandent qui ont soin des autres, comme
+                    le mari commande à la femme, le père et la mère aux enfants, et les maîtres aux
+                    serviteurs ; et les autres obéissent, comme les femmes à leurs maris; les
+                    enfants à leurs pères et à leurs mères, et les serviteurs à leurs maîtres. Mais
+                    dans la maison d’un homme de bien qui vit de la foi et qui est étranger ici-bas,
+                    ceux qui commandent servent ceux à qui ils semblent commander ; car ils
+                    commandent, non par un esprit de domination, mais par un esprit de charité ; ils
+                    ne veulent pas donner avec orgueil des ordres, mais avec bonté des secours.</p>
+            </div>
+            <div type="section">
+                <head type="title_section">Liber XIX, Chapitre 16</head>
+                <p xml:lang="la">Quocirca etiamsi habuerunt servos iusti <emph>patres</emph> nostri,
+                    sic administrabant domesticam pacem, ut secundum haec temporalia bona
+                        <emph>filiorum</emph> sortem a servorum condicione distinguerent; ad Deum
+                    autem colendum, in quo aeterna bona speranda sunt, omnibus domus suae membris
+                    pari dilectione consulerent. Quod naturalis ordo ita praescribit, ut nomen
+                        <emph>patrum</emph>
+                    <emph>familias</emph> hinc exortum sit et tam late vulgatum, ut etiam inique
+                    dominantes hoc se gaudeant appellari . Qui autem veri <emph>patres</emph>
+                    <emph>familias</emph> sunt, omnibus in <emph>familia</emph> sua tamquam
+                        <emph>filiis</emph> ad colendum et promerendum Deum consulunt, desiderantes
+                    atque optantes venire ad caelestem domum, ubi necessarium non sit officium
+                    imperandi mortalibus, quia necessarium non erit officium consulendi iam in illa
+                    immortalitate felicibus; quo donec veniatur, magis debent <emph>patres</emph>
+                    quod dominantur, quam servi tolerare quod serviunt. Si quis autem in domo per
+                    inoboedientiam domesticae paci adversatur, corripitur seu verbo seu verbere seu
+                    quolibet alio genere poenae iusto atque licito, quantum societas humana
+                    concedit, pro eius qui corripitur utilitate, ut paci unde dissiluerat coaptetur.
+                    Sicut enim non est beneficentiae adiuvando efficere, ut bonum quod maius est
+                    amittatur; ita non est innocentiae parcendo sinere, ut in malum gravius
+                    incidatur. Pertinet ergo ad innocentis officium, non solum nemini malum inferre,
+                    verum etiam cohibere a peccato vel punire peccatum; ut aut ipse qui plectitur
+                    corrigatur experimento, aut alii terreantur exemplo. Quia igitur hominis domus
+                    initium sive particula debet esse civitatis, omne autem initium ad aliquem sui
+                    generis finem et omnis pars ad universi, cuius pars est, integritatem refertur,
+                    satis apparet esse consequens, ut ad pacem civicam pax domestica referatur, id
+                    est, ut ordinata imperandi oboediendique concordia cohabitantium referatur ad
+                    ordinatam imperandi oboediendique concordiam civium. Ita fit, ut ex lege
+                    civitatis praecepta sumere <emph>patrem</emph>
+                    <emph>familias</emph> oporteat, quibus domum suam sic regat, ut sit paci
+                    accommoda civitatis.</p>
+                <p xml:lang="fr">Aussi nous voyons que les patriarches ne mettaient de différence
+                    entre leurs enfants et leurs esclaves que relativement aux biens temporels ;
+                    mais pour ce qui regardait le culte de Dieu, de qui nous attendons les biens
+                    éternels, ils veillaient avec une affection égale sur tous les membres de leur
+                    maison ; et cela est si conforme à l’ordre naturel, que le nom de père de
+                    famille en tire son origines, et s’est si bien établi dans le monde que les
+                    méchants eux-mêmes aiment à être appelés de ce nom. Mais ceux qui sont vrais
+                    pères de famille veillent avec une égale sollicitude à ce que tous les membres
+                    de leur maison, qui sont tous en quelque façon leurs enfants, servent et
+                    honorent Dieu, et désirent parvenir à cette maison céleste où il ne sera plus
+                    nécessaire de commander aux hommes, parce qu’ils n’auront plus de besoins
+                    auxquels il faille pourvoir ; et jusque-là, les bons maîtres portent avec plus
+                    de peine le poids du commandement que les serviteurs celui de l’esclavage. Or,
+                    si quelqu’un vient à troubler la paix domestique, il faut le châtier pour son
+                    utilité, autant que cela peut se faire justement afin de le ramener à la paix
+                    dont il s’était écarté. Comme ce n’est pas être bienfaisant que de venir en aide
+                    à une personne pour lui faire perdre un plus grand bien, ce n’est pas non plus
+                    être innocent que de la laisser tomber dans un plus grand mal sous prétexte de
+                    lui en épargner un petit. L’innocence demande non-seulement qu’on ne nuise à
+                    personne, mais encore qu’on empêche son prochain de mal faire, ou qu’on le
+                    châtie quand il a mal fait, soit afin de le corriger lui-même, soit au moins
+                    pour retenir les autres par cet exemple. Du moment donc que la maison est le
+                    germe et l’élément de la cité, tout germe, tout commencement devant se rapporter
+                    à sa fin, et tout élément, toute partie à son tour, il est visible que la paix
+                    de la maison doit se rapporter à celle de la cité, c’est-à-dire l’accord du
+                    commandement et de l’obéissance parmi les membres de la même famille à ce même
+                    accord parmi les membres de la même cité. D’où il suit que le père de famille
+                    doit régler sur la loi de la cité la conduite de sa maison, afin qu’il y ait
+                    accord entre la partie et le tout.</p>
+            </div>
+        </body>
+    </text>
+</TEI>
