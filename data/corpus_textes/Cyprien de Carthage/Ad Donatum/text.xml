@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Ad Donatum</title>
+                <author>Cyprien de Carthage</author>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Marianne Ollivier</publisher>
+                <pubPlace>Lyon</pubPlace>
+                <date>2026</date>
+                <availability status="free">
+                    <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/"/>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="editions">
+                    <title>Ad Donatum</title>
+                    <date>246</date>
+                    <respStmt>
+                        <resp>À Donat et La Vertu de patience</resp>
+                        <persName>J. Molager </persName>
+                    </respStmt>
+                    <pubPlace>Paris</pubPlace>
+                    <publisher>Les Éditions du Cerf</publisher>
+                    <date>1982</date>
+                    <series><title>Sources chrétiennes</title></series>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="section">
+                <head type="title_section">Extrait 1, p.95-96</head>
+                <p xml:lang="la">Pugnant ad bestias non crimine sed furore. Spectant <emph>filios</emph> suos
+                    <emph>patres</emph>, <emph>frater</emph> in cauea et <emph>soror</emph> praesto est, et spectaculi licet pretium
+                    largior muneris adparatus amplificet, ut maeroribus suis <emph>mater</emph> intersit, hoc pro
+                    dolor <emph>mater</emph> et redimit. Et in tam impiis spectaculis tamque diris esse se non
+                    putant oculis <emph>parricidas</emph>.</p>
+                <p xml:lang="fr">Ils combattent face à des bêtes sauvages non pour un forfait, mais
+                    par folie. Des pères regardent leurs fils, le frère est sur les gradins, la
+                    soeur présente ; il se peut même que rehausse le prix du spectacle une
+                    somptuosité plus généreuse du jeu, au point qu'une mère assiste à ce qui
+                    l'afflige : une mère, ô douleur, le paie même. Et dans ces spectacles si
+                    sacrilèges et si funestes ils ne pensent pas que leurs yeux commettent un
+                    parricide.</p>
+            </div>
+        </body>
+    </text>
+</TEI>
