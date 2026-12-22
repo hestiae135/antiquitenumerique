@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Passio sanctorum Datiui, Saturnini presbyteri et aliorum</title>
+                <author>inconnu</author>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Marianne Ollivier</publisher>
+                <pubPlace>Lyon</pubPlace>
+                <date>2026</date>
+                <availability status="free">
+                    <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/"/>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="editions">
+                    <title> Acta Maximiliani</title>
+                    <date>304</date>
+                    <respStmt>
+                        <resp> ''Mens immobilis''. Recherches sur le corpus latin des actes et des
+                            passions en Afrique romaine (IIe - VIe siècles)</resp>
+                        <persName>Sabine Fiallon</persName>
+                    </respStmt>
+                    <pubPlace>Montpellier</pubPlace>
+                    <date>2012</date>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="section">
+                <head type="title_section">Extrait 1, p. 234-235</head>
+                <p xml:lang="la">Et ne deuotissimus <emph>feminarum</emph> sexus florentissimusque sacrarum
+                    <emph>uirginum</emph> chorus certaminis tanti gloria priuaretur, omnes <emph>feminae</emph>, Christo
+                    Domino auxiliante, in <persName>Victoria</persName> congressae sunt et coronatae. Etenim <persName>Victoria</persName>,
+                    sanctissima <emph>feminarum</emph>, flos <emph>uirginum</emph>, decus et dignitas confessorum, honesta
+                    natalibus, religione sanctissima, moribus temperata, in qua naturae bonum
+                    candida <emph>pudicitia</emph> relucebat respondebatque pulchritudini corporis fides
+                    pulchrior mentis et integritas sanctitatis, ad secundam palmam restitutam sibi
+                    in Domini martyrio laetabatur. Huic namque ab infantia iam clara <emph>pudicitiae</emph>
+                    signa fulgebant et in rudibus adhuc annis apparebat rigor castissimus mentis et
+                    quaedam dignitas futurae passionis. Denique postquam plena <emph>uirginitas</emph> adultum
+                    aetatis tempus expleuit, cum <emph>puella</emph> nolens et reluctans in <emph>nuptias</emph> a <emph>parentibus</emph>
+                    cogeretur inuitaeque sibi traderent <emph>sponsum</emph> <emph>parentis</emph> ut praedo ori surgeretx ,
+                    clam sese per praeceps <emph>puella</emph> dimittit aurisque famulantibus supportata
+                    incolumis gremio terrae suscipitur, ne quae fuerat postmodum etiam pro Christo
+                    Domino passura, pro sola tunc <emph>pudicitia</emph> moreretur. Liberata igitur <emph>nuptialibus</emph>
+                    taedis illusoque simul cum <emph>parentibus</emph> <emph>sponso</emph>, media pene de ipsa <emph>nuptiarum</emph>
+                    frequentia prosiliens ad aedem <emph>pudicitiae</emph> portumque <emph>pudoris</emph> ecclesiam intacta
+                    uirgo confugit : ibique consecrati Deo dicatique capitis in perpetuam
+                    <emph>uirginitatem</emph> sacratissimum crinem inconcusso pudore seruauit. Haec ergo ad
+                    martyrium properans, florentem <emph>pudicitiae</emph> palmam triumphali dextera praeferebat.
+                    Namque interroganti proconsulib quid profiteretur, clara uoce respondit : «
+                    Christiana sum. »</p>
+                <p xml:lang="fr">Et pour que le sexe très pieux des femmes et le chœur très
+                    florissant des vierges sacrées ne fussent pas privés de la gloire d’un si grand
+                    combat, toutes les femmes, avec l’aide du Christ Seigneur, se lancèrent dans la
+                    mêlée et furent couronnées en la personne de Victoria. En effet, Victoria, très
+                    sainte parmi les femmes, fleur des vierges, honneur et dignité des confesseurs,
+                    honorable par la naissance, très sainte par la religion, réservée dans sa
+                    conduite, personne chez qui le bon naturel s’illuminait d’une chasteté éclatante
+                    et dont la beauté physique n’était que le reflet d’une foi spirituelle, plus
+                    belle encore, et d’une sainte innocence, Victoria donc se réjouissait de
+                    recevoir une seconde palme dans le martyre pour le Seigneur. Car dès son
+                    enfance, brillaient chez elle des signes clairs de réserve et, dans les années
+                    où elle était encore sans expérience, apparaissait la rigueur très chaste de son
+                    âme et une certaine dignité de la passion à venir. Enfin, parvenue à l’âge
+                    adulte, sa virginité intacte, la jeune fille, malgré son refus et son
+                    opposition, fut contrainte au mariage par ses parents et ses parents lui
+                    imposèrent un fiancé contre son gré si bien qu’il apparut à ses yeux comme un
+                    voleur ; la jeune fille alors se jette secrètement dans le vide : soutenue par
+                    les airs mis à son service, elle est déposée saine et sauve dans le giron de la
+                    terre, pour éviter que la jeune femme qui devait ensuite subir aussi la passion
+                    pour le Christ Seigneur ne mourût que pour sa pudeur. Libérée donc des torches
+                    nuptiales et ayant déjoué son fiancé en même temps que ses parents, elle
+                    s’élança presque du milieu de la foule présente pour ses noces et se réfugia,
+                    vierge pure, à l’église, sanctuaire de la chasteté et refuge de la pudeur. Et
+                    là, elle préserva dans une pudeur inébranlable la chevelure si sacrée d’une tête
+                    vouée à Dieu et dédiée à la virginité perpétuelle. En se hâtant donc vers le
+                    martyre, elle brandissait d’une main droite triomphale la florissante palme de
+                    la chasteté. Et en effet, alors que le proconsul lui demandait ce qu’elle avait
+                    à déclarer, elle répondit d’une voix claire : « Je suis chrétienne. »</p>
+            </div>
+            <div type="section">
+                <head type="title_section">Extrait 2, p. 235</head>
+                <p xml:lang="la">Et cum a <persName>Fortunatiano</persName> <emph>fratre</emph> togato eiusque defensore uanis
+                    argumentationibus mente capta esse diceretur, <persName>Victoria</persName> respondit : « Mens mea
+                    est, inquit, numquam mutata sum. » Ad haec proconsul : « Vis ire, inquit, cum
+                    <persName>Fortunatiano</persName> <emph>fratre</emph> tuo ? » Respondit : « Nolo quia christiana sum et illi sunt
+                    <emph>fratres</emph> mei qui Dei praecepta custodiunt. » O <emph>puellam</emph> diuinae legis auctoritate
+                    fundatam ! O <emph>uirginem</emph> gloriosam aeterno regi merito consecretam ! O beatissimam
+                    martyram euangelica professione clarissimam ! Qua dominica uoce respondit : « Hi
+                    sunt <emph>fratres</emph> mei qui Dei praecepta custodiunt. » Quibus auditis <persName>Anullinus</persName>,
+                    deposita iudicis auctoritate, ad persuasionem <emph>puellae</emph> descendit : « Consule tibi
+                    , inquit, uides enim <emph>fratrem</emph> tuum prouidere cupientem saluti tuae. » Cui martyra
+                    Christi : « Mens mea est, inquit, numquam mutata sum ; nam et in collecta fui et
+                    dominicum cum <emph>fratribus</emph> celebraui, quia christiana sum. » Mox cum haec <persName>Anullinus</persName>
+                    audisset, furiis agitatus exarsit et puellam sacratissimam martyrem Christi in
+                    carcerem una cum ceteris religans, passioni omnes dominicae reseruauit.</p>
+                <p xml:lang="fr">Et devant Fortunatianus, son frère avocat et son défenseur, qui
+                    disait qu’elle avait l’esprit envoûté par de vaines séductions, Victoria
+                    répondit : « J’ai mon esprit, dit-elle, jamais je n’ai changé. » À cela le
+                    proconsul : « Veux-tu aller, dit-il, avec Fortunatianus, ton frère ? » Elle
+                    répondit : « Je ne veux pas parce que je suis chrétienne et que mes frères sont
+                    ceux qui observent les préceptes de Dieu. » Ô jeune fille, solidement établie
+                    sur l’autorité de la loi divine ! Ô vierge glorieuse consacrée à juste titre au
+                    Roi éternel ! O bienheureuse martyre si illustre par sa profession de foi
+                    évangélique ! C’est par la voix du Seigneur qu’elle répondit : « Mes frères sont
+                    ceux qui observent les préceptes de Dieu. » À ces mots, Anullinus, oubliant son
+                    autorité de juge, descendit de sa tribune pour persuader la jeune fille : «
+                    Réfléchis, dit-il, tu vois bien que ton frère désire assurer ton salut. » Mais
+                    la martyre du Christ dit : « J’ai mon esprit, jamais je n’ai changé. En effet,
+                    j’ai aussi à l’office et j’ai célébré le service dominical avec mes frères, car
+                    je suis chrétienne. » Dès qu’Anullinus eut entendu cela, il s’embrasa pris d’un
+                    accès de fureur : il renvoya en prison avec tous les autres la jeune fille, très
+                    sainte martyre du Christ, et les réserva tous pour la passion du Seigneur.</p>
+            </div>
+            <div type="section">
+                <head type="title_section">Extrait 3, p.226</head>
+                <p xml:lang="la">(...) emersit <persName>Fortunatianus</persName> sanctissimae <persName>Victoriae</persName> martyris <emph>frater</emph>,
+                    uir sane togatus sed a religionis christianae sanctissimo cultu ipsis temporibus
+                    alienus. Qui suspensum in eculeo martyrem profanis uocibus hactenus arguebat : «
+                    Hic est, ait, Domine, qui per absentiam <emph>patris</emph> nostri, nobis hic studentibus,
+                    <emph>sororem</emph> nostram <persName>Victoriam</persName> seducens hinc de splendidissima Carthaginis ciuitate
+                    una cum <persName>Secunda</persName> et <persName>Restituta</persName> ad Abitinensem coloniam secum usque perduxit quique
+                    numquam domum nostram ingressus est, nisi tunc quando quibusdam persuasionibus
+                    <emph>puellares</emph> animos illiciebat. » Sed enim non tulit <persName>Victoria</persName>, clarissima martyr
+                    Domini, collegam et conmartyrem suum falso appeti senatorem statimque christiana
+                    libertate prorumpens : « Nullius, inquit, persuasionep profecta sum nec cum ipso
+                    ad Abitinas ueni. Hoc possum per ciues probare. Omnia mea sponte atque uoluntate
+                    perfeci ; nam et in collecta fui et dominicum cum <emph>fratribus</emph> celebraui quia
+                    christiana sum. » Tunc impudens aduocatus maledicta exaggerabat in martyrem ; e
+                    contra martyr gloriosus de eculeo cuncta uera responsione soluebat.</p>
+                <p xml:lang="fr">(...) quand apparut Fortunatianus, frère de la très sainte martyre
+                    Victoria, un avocat sans doute, mais encore étranger en ces temps-là au culte
+                    très saint de la religion chrétienne. Il lançait jusque-là avec des propos
+                    impies des accusations contre le martyr suspendu au chevalet : « C’est lui,
+                    Seigneur, dit-il, qui en l’absence de notre père, alors que nous travaillions
+                    ici, a séduit notre sœur Victoria et l’a emmenée avec lui de la si splendide
+                    cité de Carthage, en compagnie de Secunda et Restituta, à la colonie d’Abitina.
+                    Il n’est jamais entré dans notre maison qu’en charmant et en influençant les
+                    esprits des jeunes filles. » Mais Victoria, la très illustre martyre du
+                    Seigneur, ne supporta pas qu’on attaquât faussement le sénateur, son confrère et
+                    compagnon de martyre et aussitôt elle se précipita avec la liberté d’une
+                    chrétienne : « Ce n’est sous l’influence de personne que je suis partie et ce
+                    n’est pas avec lui que je ne suis pas allée à Abitina. Je peux le prouver sur le
+                    témoignage de concitoyens. J’ai tout accompli spontanément et selon ma propre
+                    volonté ; car j’ai été à l’office et j’ai célébré le service dominical avec mes
+                    frères, parce que je suis chrétienne. » Alors l’impudent avocat redoublait de
+                    médisances contre le martyr ; en face, le glorieux martyr, depuis son chevalet,
+                    les réfutait toutes disant en réponse la vérité.</p>
+            </div>
+            <div type="section">
+                <head type="title_section">Extrait 4, p. 235-236</head>
+                <p xml:lang="la">Sed <persName>Hilarianus</persName> adhuc supererat, unus de natis presbyteri martyris
+                    <persName>Saturnini</persName>, qui aetatem <emph>paruulam</emph> suam ingenti deuotione uincebat. Hic <emph>patris</emph>
+                    <emph>fratrumque</emph> triumphis approperans iungi, diras tyranni minas non tam exhorruit
+                    quam in nihilum duxit. Huic cum diceretur : « <emph>Patrem</emph> tuum aut <emph>fratres</emph> tuos
+                    secutus es ? » subito breui de corpore uox iuuenilisc auditur et angustum pueri
+                    pectus ad confessionem Domini totum aperitur in uoce respondentis : «
+                    Christianus sum et mea sponte atque uoluntate cum <emph>patre</emph> meo et cum <emph>fratribus</emph>
+                    feci collectam. » Audiebas <emph>patris</emph> <persName>Saturnini</persName> martyris uocem per dulces <emph>filii</emph>
+                    meatus exire et confitentem Christum Dominum linguam de <emph>fratris</emph> exemplo securam.
+                    Sed proconsul stultus non intellegens contra se non homines sed Deum in
+                    martyribus dimicare, nec quia in puerilibus annis ingentes animos sentiebat,
+                    putabat puerum tormentis infantiae posse terreri. Denique : « Amputabo, inquit,
+                    et tollod tibi et nasum et auriculas et sic te dimittoe . » Ad haec <persName>Hilarianus</persName>,
+                    <emph>puer</emph> <emph>patris</emph> <emph>fratrumque</emph> uirtutibus gloriosus qui iam didicerat a maioribus suis
+                    tormenta contemnere, clara uoce respondit : « Quicquid facere uolueris fac, quia
+                    christianus sum. »</p>
+                <p xml:lang="fr">Mais il restait encore Hilarianus, un des fils du prêtre martyr
+                    Saturninus, qui domptait son jeune âge par une immense dévotion. Dans sa hâte
+                    d’être uni aux triomphes de son père et de ses frères, il s’effrayait d’autant
+                    moins des menaces du tyran qu’il ne les tenait pour rien. Alors qu’on lui disait
+                    : « As-tu suivi ton père ou tes frères ? », on entend aussitôt sortir de son
+                    frêle corps une voix de jeune homme et le petit cœur du garçon s’ouvre tout
+                    entier pour confesser le Seigneur avec les mots de sa réponse : « Je suis
+                    chrétien, et c’est spontanément et volontairement qu’avec mon père et mes
+                    frères, j’ai été à l’office. » On entendait la voix du père, le martyr
+                    Saturninus, sortir de la douce bouche de son fils ; on entendait une langue qui
+                    confessait le Christ Seigneur et qui était sûre de suivre l’exemple de ses
+                    frères. Mais le stupide proconsul, ne comprenant pas que ce n’était pas des
+                    hommes mais Dieu qui se battait contre lui à travers les martyrs, ni que Dieu
+                    percevait les grandes âmes dès leur enfance, pensait qu’il pouvait terrifier le
+                    garçon avec des tortures enfantines : « Je vais te mutiler, dit-il enfin, je te
+                    coupe le nez et les oreilles et je te renvoie dans cet état. » À cela
+                    Hilarianus, enfant glorieux des vertus de son père et de ses frères, qui avait
+                    déjà appris de ses aînés à mépriser les tortures, répondit d’une voix claire : «
+                    Fais tout ce que tu voudras, car je suis chrétien. »</p>
+            </div>
+        </body>
+    </text>
+</TEI>
