@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Passio sanctarum uirginum Maximae et Secundae et Donatillae</title>
+                <author>inconnu</author>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Marianne Ollivier</publisher>
+                <pubPlace>Lyon</pubPlace>
+                <date>2026</date>
+                <availability status="free">
+                    <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/"/>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="editions">
+                    <title> Passio sanctarum uirginum Maximae et Secundae et Donatillae</title>
+                    <date>304</date>
+                    <respStmt>
+                        <resp> ''Mens immobilis''. Recherches sur le corpus latin des actes et des
+                            passions en Afrique romaine (IIe - VIe siècles)</resp>
+                        <persName>Sabine Fiallon</persName>
+                    </respStmt>
+                    <pubPlace>Montpellier</pubPlace>
+                    <date>2012</date>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="section">
+                <head type="title_section">Extrait 1, p. 261</head>
+                <p xml:lang="la">Cumque illae surgerent et ambularent, erat ibi quaedam
+                        <emph>puella</emph>, nomine <persName>Secunda</persName>, annorum circiter
+                    duodecim, cui multae condiciones sponsales euenerant et omnes contempserat quia
+                    unum tantum diligebat Deum. Cumque eas proficisci uiderent par maenianum domus
+                    suae nimis excelsum respiciens, exinde se praecipitauit nullum habens ante
+                    oculos intuitum diuitiarum <emph>parentum</emph> : omnes utique mundi huius, ut
+                    dictum est, squalores contempsit, diuitias despexit, unum concupiuit quem in
+                    aeternum inuenire meruit. Ergo proficiscentibus <persName>Maxima</persName> et
+                        <persName>Donatilla</persName> a Thuburbo, <persName>Secunda</persName>
+                    clamabat : « Nolite, <emph>sorores</emph>, me dimittere. »
+                        <persName>Maxima</persName> et <persName>Donatilla</persName> dixerunt ei :
+                    « Vade, quia unica es <emph>patri</emph> tuo : cui eum dimitteres ? »
+                        <persName>Secunda</persName> uero dicebat : « Melius est mihi contemnere
+                        <emph>patrem</emph> carnalem et diligere spiritalem. »
+                        <persName>Maxima</persName> et <persName>Donatilla</persName> dixerunt ei :
+                    « Considera aetatem <emph>patris</emph> tui et noli eum dimittere. »
+                        <persName>Secunda</persName> dixit : « Reddet uobis Deus, si me
+                    dereliqueritis. » <persName>Maxima</persName> respondit : « Scito quia nobis
+                    sententia praeparata est. Numquid poteris sufferre ? » Sancta
+                        <persName>Secunda</persName> dixit : « Me sententia huius mundi terrere non
+                    potest quia <emph>sponsum</emph> quaero spiritalem Iesum Christum. »
+                        <persName>Maxima</persName> respondit : « Fragilis est caro huius aetatis. »
+                    – « Sed <emph>sponsum</emph> ego cupio accipere qui <emph>uirginitatem</emph>
+                    non corrumpit. O qualis <emph>sponsus</emph> est qui minimas consolatur et
+                    confortat ! » <persName>Donatilla</persName> respondit : « Eamus ergo
+                        <emph>puella</emph>. Dies nobis properat passionis et angelus benedictionis
+                    obuiam uenit nobis. » Exierunt itaque de loco illo et sol occubuit .</p>
+                <p xml:lang="fr">Alors qu’elles se levaient et marchaient, il y avait là une jeune
+                    fille, du nom de Secunda, d’environ douze ans, à qui s’étaient présentées de
+                    nombreuses occasions de fiançailles et qui les avait toutes méprisées car elle
+                    n’aimait que Dieu seul. Alors qu’elle voyait les jeunes filles partir en
+                    regardant du haut d’un balcon très élevé de sa maison, elle se jeta de là dans
+                    le vide, sans le moindre égard pour les richesses de ses parents qu’elle avait
+                    sous les yeux : de toute façon, toutes les saletés de ce monde, comme on dit,
+                    elle les méprisa, elle dédaigna les richesses, elle ne désira que le seul
+                    qu’elle mérita de trouver pour toujours. Donc, alors que Maxima et Donatilla
+                    partaient de Thuburbo, Secunda s’écriait : « Ne m’abandonnez pas, mes sœurs. »
+                    Maxima et Donatilla lui dirent : « Va, parce que tu es la fille unique de ton
+                    père : à qui l’abandonnerais-tu ? » Mais Secunda disait : « Il est mieux pour
+                    moi de mépriser mon père selon la chair et d’aimer mon père selon l’esprit. »
+                    Maxima et Donatilla lui dirent : « Considère l’âge de ton père et ne l’abandonne
+                    pas. » Sainte Secunda dit : « Dieu vous le rendra si vous me laissez. » Maxima
+                    répondit : « Sache qu’une sentence nous attend. Est-ce que tu pourras la
+                    supporter ? » Secunda dit : « Une sentence de ce monde ne peut me terrifier,
+                    puisque je suis en quête de mon fiancé spirituel, Jésus Christ. » Maxima
+                    répondit : « Faible est la chair de cet âge. » – « Mais moi je désire accueillir
+                    le fiancé qui ne corrompt pas la virginité. Ô quel fiancé que celui qui console
+                    et conforte les plus petites ! » Donatilla répondit : « Allons donc, jeune
+                    fille. Pour nous, le jour de la passion approche et l’ange de bénédiction vient
+                    à notre rencontre. » Elles quittèrent donc ce lieu et le soleil se coucha.</p>
+            </div>
+            <div type="section">
+                <head type="title_section">Extrait 2, p. 260-261</head>
+                <p xml:lang="la"> <persName>Anullinus</persName> dixit : « Qui ergo sunt tecum ? » <persName>Maxima</persName> respondit : «
+                    <persName>Donatilla</persName> <emph>soror</emph> mea. » <persName>Anullinus</persName> dixit : « <persName>Donatilla</persName>, christiana es an pagana ?
+                    » <persName>Donatilla</persName> respondit : « Adhuc daemon perseuerat in te. Tu ab illo tentaris,
+                    sed alios tentare non poteris. » <persName>Anullinus</persName> dixit : « Adhuc in hac eadem
+                    uoluntate perseueratis ? » <persName>Donatilla</persName> respondit : « Auctoritas nostra Christus
+                    est, auctoritas tua Diabolus est. Inter Deum et Diabolum magna distantia est.
+                    Per nos Deus benedicitur, per te uero Diabolus maledicitur. » <persName>Anullinus</persName> dixit :
+                    « Sacrificate uos quia bonum est timere et praeceptum dominorum seruare. »
+                    Donatilla respondit : « Praeceptum imperatoris cadet, consilium autem Domini
+                    manet in aeternum. » <persName>Anullinus</persName> dixit : « Considera tecum, <emph>puella</emph>, ne tormenta
+                    patiaris. » <persName>Donatilla</persName> respondit : « Tormenta tua proderunt multum animae meae.
+                    »</p>
+                <p xml:lang="fr">3. Anullinus dit : « Qui donc est avec toi ? » Maxima répondit : «
+                    Donatilla, ma sœur. » Anullinus dit : « Donatilla, es-tu chrétienne ou païenne ?
+                    » Donatilla répondit : « Le démon persévère encore en toi. Tu es tenté par lui,
+                    mais tu ne pourras tenter les autres. » Anullinus dit : « Vous persévérez encore
+                    dans cette même volonté ? » Donatilla répondit : « Notre autorité, c’est le
+                    Christ, ton autorité, c’est le Diable. Entre Dieu et le Diable, il y a une
+                    grande différence. Par nous, Dieu est béni mais par toi le Diable est maudit. »
+                    Anullinus dit : « Vous, sacrifiez, car il est bon de craindre et d’observer le
+                    précepte de nos seigneurs. » Donatilla répondit : « Le précepte de l’empereur
+                    disparaîtra mais le précepte du Seigneur demeure éternellement. » Anullinus dit
+                    : « Réfléchis, jeune fille, pour ne pas subir les tortures. » Donatilla répondit
+                    : « Tes tortures seront très utiles à mon âme. »</p>
+            </div>
+        </body>
+    </text>
+</TEI>
