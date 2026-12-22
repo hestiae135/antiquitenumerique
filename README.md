@@ -50,10 +50,10 @@ antiquitenumerique/
 │   ├── introduction_au_corpus.md   analyse chronologique du corpus
 │   ├── suivi.md                    (vide)
 │   └── corpus_textes/
-│       ├── Augustin d'Hippone/     (à compléter)
-│       ├── Tertullien/             (à compléter)
+│       ├── Augustin d'Hippone/     9 oeuvres
+│       ├── Tertullien/             11 oeuvres
 │       ├── Cyprien de Carthage/    6 œuvres
-│       └── Passions/               8 textes
+│       └── Passions/               8 oeuvres
 ├── journal/                        suivi daté du projet
 └── prompts/                        prompts utilisés avec l’IA
 ```
