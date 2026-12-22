@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-stylesheet type="text/css" href="null"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>De pudicitia</title>
+                <author>Tertullien</author>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Marianne Ollivier</publisher>
+                <pubPlace>Lyon</pubPlace>
+                <date>2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="editions">
+                    <title>La Pudicité </title>
+                    <respStmt>
+                        <resp>édition</resp>
+                        <persName>C. Micaelli, C. Munier, </persName>
+                    </respStmt>
+                    <publisher>Cerf</publisher>
+                    <date>1993 </date>
+                    <series>
+                        <title>Sources Chrétiennes</title>
+                    </series>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="section">
+                <head type="title_section">Extrait 1, p.152-153</head>
+                <p xml:lang="la">Nobis autem maxima aut summa sic quoque praecauentur, dum nec
+                    secundas quidem post fidem <emph>nuptias</emph> permittitur nosse,
+                        <emph>nuptialibus</emph> et dotalibus, si forte, tabulis a moechiae et
+                        <emph>fornicationis</emph> opere diuersas, et ideo durissime nos infamantes
+                    Paracletum disciplinae enormitate digamos foris sistimus. Eundem limitem liminis
+                    moechis quoque et <emph>fornicatoribus</emph> figimus ieiunas pacis lacrimas
+                    profusuris nec amplius ab ecclesia quam publicationem dedecoris relaturis.</p>
+                <p xml:lang="fr">Chez nous, au contraire, les fautes très graves, ou capitales, sont
+                    également l'objet de mesures préventives, en ce sens que nous ne permettons pas
+                    d'envisager même de secondes noces, après que l'on a embrassé la foi chrétienne
+                    ; en effet, celles-ci ne se distingueraient guère de l'adultère et de la
+                    fornication que par le contrat rédigé en vue du mariage ou de la dot. Voilà
+                    pourquoi nous jetons dehors avec la plus grande rigueur les digames, qui donne
+                    mauvaise réputation au Paraclet pour l'excessive sévérité de sa discipline,
+                    contraire à la morale chrétienne. Nous dressons, sur le seuil, la même barrière
+                    contre les adultères et les fornicateurs : ils verseront des larmes avides de
+                    réconciliation sans obtenir rien d'autre de l'Église que la publication de leur
+                    déshonneur.</p>
+            </div>
+            <div type="section">
+                <head type="title_section">Extrait 2, p.234-235</head>
+                <p xml:lang="la">Innuptis quoque et uiduis bonum esse dicit exemplo eius
+                    perseuerare, si uero deficerent, <emph>nubere</emph> ; qui praest nubre quam uri.</p>
+                <p xml:lang="fr">Aux célibataires et aux veufs, il dit qu'il est bon de demeurer en
+                    leur condition, conformément à son exemple ; mais s'ils ne peuvent se contenir,
+                    qu'ils se marient,c ar « mieux vaut se marier que de brûler".</p>
+            </div>
+        </body>
+    </text>
+</TEI>
