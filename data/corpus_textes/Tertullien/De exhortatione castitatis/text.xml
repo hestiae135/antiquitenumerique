@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-stylesheet type="text/css" href="null"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>De exhortatione castitatis</title>
+                <author>Tertullien</author>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Marianne Ollivier</publisher>
+                <pubPlace>Lyon</pubPlace>
+                <date>2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="editions">
+                    <title>Exhortation à la chasteté </title>
+                    <respStmt>
+                        <resp>édition</resp>
+                        <persName>C. Moreschini, J-C. Fredouille </persName>
+                    </respStmt>
+                    <publisher>Cerf</publisher>
+                    <date>1985</date>
+                    <series><title>Sources Chrétiennes</title></series>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="section">
+                <head type="title_section">Extrait 1, p.110-111</head>
+                <p xml:lang="la">Praetendimus necessitates adminiculo: domum administrandam,
+                    <emph>familiam</emph> regendam, loculos, claues custodiendas, lanificium dispensandum, uictum
+                    procurandum, curas comminuendas. Scilicet solis <emph>maritorum</emph> domibus bene est.
+                    Perierunt caelibum <emph>familiae</emph>, res spadonum, fortunae militum aut peregrinantium
+                    sine <emph>uxoribus</emph>.</p>
+                <p xml:lang="fr">Nous mettons en avant la nécessité d'être aidés : administration de
+                    la maison, direction des esclaves, garde des coffres et des clefs, répartition
+                    du travail de la laine, soin de la nourriture, partage des soucis. Apparemment
+                    que tout ne va bien que dans les maisons des hommes mariés ! Et c'est une
+                    catastrophe pour les esclaves des célibataires, les biens des eunuques, la
+                    fortune des soldats ou des voyageurs sans épouses ! Ne sommes-nous pas aussi des
+                    soldats, et d'une discipline d'autant plus sévère que nous le sommes d'un
+                    empereur plus grand ? Ne sommes-nous pas aussi des voyageurs en ce siècle ?
+                    Pourquoi, toi qui es chrétien, t'es-tu mis dans une telle situation que tu ne
+                    puisses rester sans épouse ?</p>
+            </div>
+        </body>
+    </text>
+</TEI>
