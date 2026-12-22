@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-stylesheet type="text/css" href="null"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>De baptismo</title>
+                <author>Tertullien</author>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Marianne Ollivier</publisher>
+                <pubPlace>Lyon</pubPlace>
+                <date>2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="editions">
+                    <title>Traité du Baptême</title>
+                    <respStmt>
+                        <resp>édition</resp>
+                        <persName>R. F. Refoulé et M. Drouzy </persName>
+                    </respStmt>
+                    <publisher>Cerf</publisher>
+                    <date>2002</date>
+                    <series><title>Sources Chrétiennes</title></series>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="section">
+                <head type="title_section">Extrait 1, p.92-93</head>
+                <p xml:lang="la">Non minore de causa innupti quoque procrastinandi in quibus
+                    temptatio praeparata est tam <emph>virginibus</emph> per maturitatem quam viduis per
+                    vagationem, donec aut <emph>nubant</emph> aut <emph>continentiae</emph> corroborentur. Si qui pondus
+                    intelligant <emph>baptismi</emph> ùagis timebun consecutionem quam dilationem : fides integra
+                    secura est de salute ! </p>
+                <p xml:lang="fr">Pour un raison non moins grave, il faut ajourner ceux qui ne sont
+                    pas mariés, car la tentation les guette, aussi bien les vierges pour leur
+                    maturité que les veuves dans leur instabilité. Retarde le baptême jusqu'à ce
+                    qu'ils soient ou mariés ou plus fort pour pratiquer la continence. Si on
+                    comprend de quel poids est le baptême, on craindra plus de le recevoir que de le
+                    voir différer : la foi intègre est assurée du salut.</p>
+            </div>
+        </body>
+    </text>
+</TEI>
