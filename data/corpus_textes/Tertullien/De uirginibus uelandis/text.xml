@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>De uirginibus uelandis </title>
+                <author>Tertullien</author>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Marianne Ollivier</publisher>
+                <pubPlace>Lyon</pubPlace>
+                <date>2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="editions">
+                    <title>Le voile des vierges </title>
+                    <respStmt>
+                        <resp>édition</resp>
+                        <persName>Eva Schulz-Flügel, Paul Mattei </persName>
+                    </respStmt>
+                    <publisher>Cerf</publisher>
+                    <date>1997</date>
+                    <series>
+                        <title>Sources Chrétiennes</title>
+                    </series>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="section">
+                <head type="title_section">Extrait 1, p.136-137</head>
+                <p xml:lang="la">arbitrio commissa res erat, ut quaeque uoluisset aut tegi aut
+                    prostitui, sicut et <emph>nubere</emph>, quod et ipsum neque cogitur neque
+                    prohibetur.</p>
+                <p xml:lang="fr">On s'en remettait à la conscience de chaque vierge, selon qu'elle
+                    voulait se couvrir ou s'offrir aux regards - tout comme se marier, ce qui n'est
+                    non plus ni exigé ni interdit.</p>
+            </div>
+            <div type="section">
+                <head type="title_section">Extrait 2, p.140-141</head>
+                <p xml:lang="la">Ceterum potuit hic quoque constituere differentiam inter
+                        <emph>uirginem</emph> et <emph>mulierem</emph> sicut alibi dicit : Diuisa
+                    est <emph>mulier</emph> et <emph>uirgo</emph>. Igitur quas non diuisit, tacendo
+                    in altera uniit. Nec tamen quia illic diuisa est et <emph>mulier</emph> et
+                        <emph>uirgo</emph>, hic quoque patrocinabitur illa diuisio, ut quidam
+                    uolunt.(…) Diuisa est, inquit, <emph>mulier</emph> et <emph>uirgo</emph> Quare ?
+                    Quoniam innupta, id est <emph>uirgo</emph>, cogitat ea quae sunt Domini, ut sit
+                    sancta et corpore et spiritu, <emph>nupta</emph> autem, id est non
+                        <emph>uirgo</emph>, cogitat quomodo placeat uiro.</p>
+                <p xml:lang="fr">Sinon, ici aussi, il aurait pu marquer une distinction entre la
+                    vierge et la femme, comme il dit ailleurs : « Il y a une différence entre la
+                    femme et la vierge. » Donc, en ne les séparant pas, implicitement, il les unit
+                    sous un seul vocable. Et ce n'est pas parce que, là, une différence est faite
+                    entre la femme et la vierge qu'ici aussi cette différence intervient,ainsi que
+                    le veulent certains. (...) Mais le présent cas où sont impliquées la femme et la
+                    vierge diffère beaucoup de ce type. « Il y a une différence, dit-il, entre la
+                    femme et la vierge. » Pourquoi ? Parce que « la femme non mariée » -
+                    c'est-à-dire la vierge - « a souci des affaires du Seigneur, elle cherche à être
+                    sainte de corps et d'esprit ; la femme mariée » - c'est-à-dire celle qui n'est
+                    plus vierge - « elle, a souci des moyens de plaire à son mari. »</p>
+            </div>
+            <div type="section">
+                <head type="title_section">Extrait 3, p.152-153</head>
+                <p xml:lang="la">Si caput <emph>mulieris</emph>
+                    <emph>uir</emph> est, utique et <emph>uirginis</emph>, de qua fit illa quae
+                        <emph>nupsit</emph>, nisi si <emph>uirgo</emph> tertium genus est
+                    monstruosum aliquod sui capitis.</p>
+                <p xml:lang="fr">Si « le chef de la femme, c'est l'homme », il l'est bien sûr aussi
+                    de la vierge qu'était la femme qui se marie, à moins que les vierges ne forment
+                    un troisième sexe monstrueux, sous un chef particulier.</p>
+            </div>
+            <div type="section">
+                <head type="title_section">Extrait 4 p.164-165</head>
+                <p xml:lang="la">Non ita est autem, sed ex quo intelligere se coeperit et sensum
+                    naturae suae intrare et de <emph>uirginis</emph> exire et pati nouum illud quod
+                    alterius aetatis est. Nam et principis generis <persName>Adam</persName> et
+                        <persName>Eua</persName>, quamdiu intellectu carebant, nudi agebant ; at ubi
+                    de arbore agnitionis gustauerunt, nihil primum senserunt quam erubescendum ; ita
+                    sui quique sexus intellectum tegmine notauerunt.</p>
+                <p xml:lang="fr">Mais non, ce n'est pas cela : la vierge doit se voiler dès lors
+                    qu'elle commence à connaître ce qu'elle est, à entrer dans le sentiment de sa
+                    nature, à perdre celui de sa virginité, et à subir cette nouveauté qui est le
+                    propre de l'âge suivant. Car les auteurs de notre race, Adam et Ève, restèrent
+                    nus eux aussi tant qu'ils n'eurent pas la connaissance ; mais dès qu'ils eurent
+                    goûté à l'arbre de la science, leur premier sentiment fut la honte ; c'est en se
+                    vêtant qu'ils manifestèrent chacun la connaissance qu'ils avaient de leur
+                    sexualité.</p>
+            </div>
+            <div type="section">
+                <head type="title_section">Extrait 5, p.168-169</head>
+                <p xml:lang="la">Si congressio uiri <emph>mulierem</emph> facit, non tegantur nisi
+                    post ipsam <emph>nuptiarum</emph> passionem - atquin etiam apud ethnicos uelatae
+                    ad <emph>uirum</emph> ducuntur - ; si autem ad desponsationem uelantur, quia et
+                    corpore et spiritu <emph>masculo</emph> mixtae sunt per osculum et dexteras, per
+                    quae primum resignarunt <emph>pudorem</emph>, spiritu per commune conscientiae
+                    pignus, quo totam condixerunt confusionem, quanto magis tempus illas uelabit,
+                    sine quo <emph>sponsari</emph> non possunt et quo urgente sine
+                        <emph>sponsalibus</emph>
+                    <emph>uirgines</emph> desinunt esse ! Tempus etiam ethnici obseruant, ut ex lege
+                    naturae iura sua aetatibus reddant ; nam <emph>feminas</emph> quidem a duodecim
+                    annis, <emph>masculum</emph> uero a duobus amplius ad negotia mittunt,
+                    pubertatem in annis, non <emph>sponsalibus</emph> aut <emph>nuptiis</emph>
+                    decernentes ; <emph>mater</emph>
+                    <emph>familiae</emph> uocatur, licet <emph>uirgo</emph>, et <emph>pater</emph>
+                    <emph>familiae</emph>, licet inuestis. A nobis nec naturalia obseruantur, quasi
+                    alius sit Deus naturae quam noster !</p>
+                <p xml:lang="fr">Si l'union avec l'homme fait la femme, qu'on la voile seulement
+                    après la consommation du mariage. Or, même chez les païens, les fiancées sont
+                    conduites voilées à leur mari. Mais si on les voile en vue des fiançailles parce
+                    qu'alors elles s'unissent à l'homme en leur corps et en leur esprit par le
+                    baiser et la jonction des mains par quoi pour la première fois elles résignent
+                    leur pudeur - en esprit encore par le gage commun du consentement qui les fait
+                    acquiescer à une totale union -, combien plus le temps les voilera-t-il : sans
+                    lui les fiançailles sont impossibles et, sous sa pression, même sans
+                    fiançailles, les filles cessent d'être vierges ! Même les gentils respectent le
+                    temps : selon la loi naturelle, ils accordent aux divers âges les droits qui
+                    leur reviennent. Car la majorité est fixée pour les femmes à douze ans, et deux
+                    ans après pour les hommes, et, ce faisant, on juge de la maturité d'après les
+                    années et non d'après fiançailles ou mariage. On appelle une femme, même vierge,
+                    maîtresse, et un homme même adolescent, maître. Mais nous, nous méprisons
+                    jusqu'aux données de la nature, comme si nous avions un autre Dieu que celui de
+                    la nature.</p>
+            </div>
+            <div type="section">
+                <head type="title_section">Extrait 6, p.166-167</head>
+                <p xml:lang="la">Et desponsatae quidem habent exemplum <persName>Rebeccae</persName>
+                    quae, cum ad <emph>sponsum</emph> ignotum adhuc ignota perduceretur, simul ipsum
+                    cognouit esse quem de longinquo perspexerat, non sustinuit dexterae
+                    colluctationem nec osculi congressionem nec salutationis communicationem, sed
+                    confessa quod senserat, id est spiritu <emph>nuptam</emph>, negauit
+                        <emph>uirginem</emph> uelata ibidem. O <emph>mulierem</emph> iam de Christi
+                    disciplina ! Ostendit enim etiam <emph>nuptias</emph> de aspectu et animo fieri
+                    quemadmodum stuprum.</p>
+                <p xml:lang="fr">Quant aux fiancées, elles ont évidemment l'exemple de Rébecca :
+                    lorsque Rébecca fut conduite à son fiancé, qui lui était aussi inconnu qu'elle
+                    de lui, et dès qu'elle eut reconnu qu'il était celui qu'elle avait aperçu de
+                    loin, elle n'attendit ni l'enlacement des mains, ni la rencontre dans le baiser,
+                    ni l'union dans la salutation, mais elle avoua ce qu'elle avait ressenti, je
+                    veux dire qu'elle était mariée en esprit ; elle nia être encore vierge et se
+                    voila sur-le-champ. O femme qui déjà suivait la discipline du Christ ! Car elle
+                    montre que les noces, tout comme le viol, se réalisent par le regard et par la
+                    pensée.</p>
+            </div>
+            <div type="section">
+                <head type="title_section">Extrait 7, p.180-181</head>
+                <p xml:lang="la">Superest etiam, ut ad ipsas conuertamur, quo libentius ista
+                    suscipiant. Oro te, siue <emph>mater</emph> siue <emph>soror</emph> siue <emph>filia</emph>, <emph>uirgo</emph>, secundum annorum
+                    nomina dixerim, uela caput, si <emph>mater</emph>, propter <emph>filios</emph>, si <emph>soror</emph>, propter <emph>fratres</emph>,
+                    si <emph>filia</emph>, propter <emph>patres</emph> : omnes in te aetates periclitantur.</p>
+                <p xml:lang="fr">Reste encore à m'adresser personnellement aux femmes concernées,
+                    pour qu'elles réservent à ces pages assez bon accueil. Je t'en prie, vierge, que
+                    tu sois mère, soeur ou fille - pour vous énumérer d'après les noms qui
+                    conviennent à vos âges -, porte le voile, si tu es mère à cause des fils, si tu
+                    es soeur à cause des frères, si tu es fille à cause des pères. Chaque âge en toi
+                    court un danger.</p>
+            </div>
+        </body>
+    </text>
+</TEI>
