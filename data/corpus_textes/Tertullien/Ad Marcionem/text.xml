@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-stylesheet type="text/css" href="null"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Aduersus Marcionem</title>
+                <author>Tertullien</author>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Marianne Ollivier</publisher>
+                <pubPlace>Lyon</pubPlace>
+                <date>2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="editions">
+                    <title>Contre Marcion </title>
+                    <respStmt>
+                        <resp>édition</resp>
+                        <persName>R. Braun </persName>
+                    </respStmt>
+                    <publisher>Cerf</publisher>
+                    <date>1990</date>
+                    <series><title>Sources Chrétiennes</title></series>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="section">
+                <head type="title_section">Liber 1, Extrait 1, p.240-243</head>
+                <p xml:lang="la"> Non tinguitur apud illum caro, nisi <emph>uirgo</emph>, nisi
+                    uidua, nisi caeleps, nisi diuortio <emph>baptisma</emph> mercata, quasi non
+                    etiam spadonibus ex <emph>nuptiis</emph> nata. Sine dubio ex damnatione coniugii
+                    institutio ista constabit. Videamus, an iusta, non quasi destructuri felicitatem
+                    sanctitatis, ut aliqui Nicolaitae, adsertores libidinis atque luxuriae, sed qui
+                    sanctitatem sine <emph>nuptiarum</emph> damnatione nouerimus et sectemur et
+                    praeferamus, non ut malo bonum, sed ut bono melius. Non enim proicimus, sed
+                    deponimus <emph>nuptias</emph>, nec praescribimus, sed suademus sanctitatem,
+                    seruantes et bonum et melius pro uiribus cuiusque sectando, tunc denique
+                        <emph>coniugium</emph> exerte defendentes, cum inimice accusatur spurcitiae
+                    nomine in destructionem Creatoris, qui proinde <emph>coniugium</emph> pro rei
+                    honestate benedixit in crementum generis humani, quemadmodum et uniuersum
+                    conditionis in integros et bonos usus. </p>
+                <p xml:lang="fr">1. Chez lui, on ne baptise une chair que vierge, veuve, célibataire
+                    ou achetant le baptême par le divorce, comme si même pour les eunuques elle
+                    n'était pas née de l'union conjugale ! Sans aucun doute cette institution
+                    recevra son assise de la condamnation du mariage 2. Voyons si elle est légitime,
+                    nous qui n'avons pas l'intention de renverser l'état bienheureux de la chasteté
+                    à la manière de quelques nicolaïtes, champions de la passion et de la luxure,
+                    mais qui, connaissant la chasteté sans condamner le mariage, nous attachons à
+                    elle et lui donnons la préférence, non comme à un bien sur le mal, mais comme à
+                    un mieux sur le bien. Nous ne rejetons pas le mariage, mais nous en déposons les
+                    charges ; nous ne prescrivons pas la chasteté, mais nous la conseillons,
+                    observant et le bien et le mieux auxquels chacun doit s'attacher selon ses
+                    forces, nous faisant enfin, expressément, les défenseurs de l'union conjugale
+                    dès lors qu'on la met en accusation avec hostilité en la traitant d'immonde pour
+                    renverser le Créateur qui a béni cette union dans la mesure où elle était
+                    pratiquée vertueusement, en vue de la multiplication du genre humain, comme il
+                    avait béni l'ensemble de la création pour des usages intègres et bons.</p>
+            </div>
+            <div type="section">
+                <head type="title_section">Liber II, Extrait 1, p.80-84</head>
+                <p xml:lang="la">Igitur usque ad delictum hominis Deus a primordio tantum bonus,
+                    exinde iudex et seuerus et, quod Marcionitae uolunt, saeuus : statim <emph>mulier</emph> in
+                    doloribus parere et <emph>uiro</emph> seruire damnatur, sed quae ante sine ulla
+                    contristatione per benedictionem incrementum generis audierat - crescite,
+                    tantum, et multiplicamini -, sed quae in adiutorium <emph>masculo</emph>, non in seruitium
+                    fuerat destinata.</p>
+                <p xml:lang="fr">Donc, jusqu'au péché de l'homme, depuis l'origine, Dieu est
+                    exclusivement bon ; c'est à partir du péché qu'il est un juge sévère et, au gré
+                    des marcionites, cruel : aussitôt la femme est condamnée à enfanter dans la
+                    douleur et à servir l'homme. Mais c'est elle qui, auparavant, avait entendu sans
+                    aucun chagrin prononcer par une bénédiction l'accroissement de sa race (c'est
+                    l'unique précepte : « Croissez et multipliez-vous ») ; c'est elle qui avait été
+                    destinée à aider l'homme, et non à le servir</p>
+            </div>
+        </body>
+    </text>
+</TEI>
