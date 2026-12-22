@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-stylesheet type="text/css" href="null"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>De praescriptione</title>
+                <author>Tertullien</author>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Marianne Ollivier</publisher>
+                <pubPlace>Lyon</pubPlace>
+                <date>2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="editions">
+                    <title>Traité de la prescription des hérétiques </title>
+                    <respStmt>
+                        <resp>édition</resp>
+                        <persName>P. De Labriolle </persName>
+                    </respStmt>
+                    <publisher>Cerf</publisher>
+                    <date>1957 </date>
+                    <series>
+                        <title>Sources Chrétiennes</title>
+                    </series>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="section">
+                <head type="title_section">Extrait 1, p.118</head>
+                <p xml:lang="la">Atquin demutatus in praedicatorem de persecutore deducitur ad
+                    <emph>fratres</emph> a <emph>fratribus</emph> ut unus ex <emph>fratribus</emph>,(…). </p>
+                <p xml:lang="fr">La vérité, c'est que devenu de persécuteur prédicateur, Paul est
+                    présenté aux frères par les frères comme un frère : (…).</p>
+            </div>
+        </body>
+    </text>
+</TEI>
