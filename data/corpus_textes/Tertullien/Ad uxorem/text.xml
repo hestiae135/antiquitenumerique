@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-stylesheet type="text/css" href="null"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Ad uxorem</title>
+                <author>Tertullien</author>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Marianne Ollivier</publisher>
+                <pubPlace>Lyon</pubPlace>
+                <date>2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="editions">
+                    <title>A son épouse</title>
+                    <respStmt>
+                        <resp>édition</resp>
+                        <persName>Charles Munier</persName>
+                    </respStmt>
+                    <publisher>Cerf</publisher>
+                    <date>1980</date>
+                    <series><title>Sources Chrétiennes</title></series>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="section">
+                <head type="title_section">Extrait 1, p.94-95</head>
+                <p xml:lang="la">Praecipio igitur tibi, quanta <emph>continentia</emph> potes, post
+                    excessum nostrum renunties <emph>nuptiis</emph>. Ne me putes propter
+                        <emph>carnis</emph> tuae integritatem reseruandam de contumeliae dolore
+                    suspectum insinuare iam hinc tibi consilium <emph>uiduitatis</emph>. (…) Sed an
+                    tibi uel cuicumque alii <emph>feminae</emph> ad Deum pertinenti proficiat quod
+                    suademus, licet retractare.</p>
+                <p xml:lang="fr">4. Voici donc ce que je t'enjoins, c'est qu'après ma mort,
+                    t'appliquant à la continence de toutes les forces dont tu es capable, tu
+                    renonces au mariage 6. Ne va pas croire que je te conseille de rester veuve dans
+                    l'intention de me réserver à moi seul les droits sur ton corps, parce que je me
+                    tourmenterais à la pensée d'être un jour méprisé. (…) Mais la ligne de conduite
+                    que je te recommande est-elle profitable pour toi ou pour toute autre femme qui
+                    appartient à Dieu, c'est là une question qu'il est permis d'examiner.</p>
+            </div>
+            <div type="section">
+                <head type="title_section">Extrait 2, p.104-105</head>
+                <p xml:lang="la">3. <emph>Carnis</emph> concupiscentia aetatis officia defendit,
+                    decoris messem requirit, gaudet de contumelia sua : dicit <emph>uirum</emph>
+                    necessarium sexui, uel auctoritatis et solatii causa, uel ut a malis rumoribus
+                    tuta sit.</p>
+                <p xml:lang="fr">3. La concupiscence de la chair allègue pour sa défense les
+                    obligations de l'âge ; elle aspire à cueillir les fruits de la beauté ; elle se
+                    glorifie de ce qui fait son déshonneur ; un mari, dit-elle, est indispensable à
+                    la femme, pour être son garant et son réconfort, ou pour la mettre à l'abri des
+                    on-dit malveillants.</p>
+            </div>
+            <div type="section">
+                <head type="title_section">Extrait 3, p.126-127</head>
+                <p xml:lang="la">2. Hanc monitionem fors de fidelibus iunctis simpliciter
+                    intellegendo putent etiam infidelibus <emph>nubere</emph> licere. Qui ita
+                    interpretatur, absit ut sciens se circumscribat. Ceterum manifestum est
+                    scripturam istameos fideles designare, qui in <emph>matrimonio</emph> gentili
+                    inuentia Dei gratia fuerint. Secundum uerba ipsa : Si quis,inquit, fidelis
+                        <emph>uxorem</emph> habet infidelem - non dicit :<emph>uxorem</emph> ducit
+                    infidelem - ostendit iam in <emph>matrimonio</emph> agentem mulieris infidelis,
+                    mox gratia Dei onuersum, perseuerare cum <emph>uxore</emph> debere, scilicet
+                    propterea, ne qui fidem consecutus putaret sibi diuertendum esse ab aliena iam
+                    et extranea quodammodo <emph>femina</emph>.</p>
+                <p xml:lang="fr">2. Comprenant littéralement cette recommandation donnée à des
+                    chrétiens mariés, on pense peut-être qu'il est permis aussi aux chrétiens de se
+                    marier avec des non chrétiens. Que celui qui retient cette interprétation,
+                    prenne garde de ne point se tromper en connaissance de cause. Car enfin
+                    l'Écriture, à cet endroit, désigne de toute évidence les croyants que la grâce
+                    de Dieu a rencontrés alors qu'ils se trouvaient déjà mariés avec des païens.
+                    Selon les termes mêmes : Si un croyant a une femme non croyante, - il ne dit pas
+                    : s'il prend pour femme une non croyante - l'Apôtre montre clairement qu'un
+                    homme engagé dans les liens du mariage avec une femme païenne, puis converti par
+                    la grâce de Dieu, doit continuer à vivre avec elle, et cela, assurément, pour
+                    éviter que celui qui a embrassé la foi se croie obligé de se séparer d'une femme
+                    de religion différente et, en quelque sorte, étrangère.</p>
+            </div>
+            <div type="section">
+                <head type="title_section">Extrait 5, p.150-153</head>
+                <p xml:lang="la">Quale iugum fidelium duorum unius spei, unius uoti, unius
+                    disciplinae, eiusdem seruitutis. Ambo <emph>fratres</emph>, ambo conserui ; nulla spiritus
+                    carnisue discretio, atquin uere duo in <emph>carne</emph> una. Vbi caro una, unus et spiritus
+                    : simul orant, simul uolutantur, simul ieiunia transigunt, alterutro docentes,
+                    alterutro exhortantes, alterutro sustinentes. In ecclesia Dei pariter
+                    utrique, pariter in conuiuio Dei, pariter in angustiis, in persecutionibus, in
+                    refrigeriis. Neuter alterum celat, neuter alterum uitat, neuter alteri grauis
+                    est. Libere aeger uisitatur, indigens sustentatur. Elemosinae sine tormento,
+                    sacrificia sine scrupulo, quotidiana diligentia sine impedimento ; non furtiua
+                    signatio, non trepida gratulatio, non muta benedictio. Sonant inter duos psalmi
+                    et hymni, et mutuo prouocant, quis melius Domino suo cantet. Talia Christus
+                    uidens et audiens gaudet. His pacem suam mittit. Vbi duo, ibi et ipse ; ubi et
+                    ipse, ibi et malus non est. </p>
+                <p xml:lang="fr">7. Quel couple que celui de deux chrétiens, unis par une seule
+                    espérance, un seul désir, une seule discipline, le même service ! Tous deux
+                    enfants d'un même père, serviteurs d'un même maître ; rien ne les sépare, ni
+                    dans l'esprit ni dans la chair ; au contraire, ils sont vraiment deux en une
+                    seule chair. Là où la chair est une, un aussi est l'esprit. Ensemble ils prient,
+                    ensemble ils se prosternent, ensemble ils observent les jeûnes ; ils
+                    s'instruisent mutuellement, s'exhortent mutuellement, s'encouragent
+                    mutuellement. 8. Ils sont l'un et l'autre à égalité dans l'église de Dieu, à
+                    égalité au banquet de Dieu, à égalité dans les épreuves, les persécutions, les
+                    consolations. Entre l'un et l'autre aucun secret, entre l'un et l'autre aucun
+                    faux-fuyant, entre l'un et l'autre aucun motif de peine. C'est en toute liberté
+                    que l'on visite les malades, que l'on assiste les indigents. Pour l'aumône pas
+                    de tracasseries, pour le sacrifice pas de contre-temps, pour l'observance des
+                    devoirs quotidiens pas d'entrave ; pas de signe de croix furtif, de salutation
+                    inquiète, de bénédiction muette. Entre eux deux, psaumes et hymnes retentissent
+                    ; ils se provoquent mutuellement pour savoir qui chante le meilleur chant à son
+                    Seigneur. Le Christ se réjouit à cette vue et à ce concert. Il leur envoie sa
+                    paix. Là où deux sont réunis, il est présent lui aussi. Là où il est présent, le
+                    Mauvais n'a point de place. </p>
+            </div>
+        </body>
+    </text>
+</TEI>
