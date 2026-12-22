@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Acta Maximiliani</title>
+                <author>inconnu</author>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Marianne Ollivier</publisher>
+                <pubPlace>Lyon</pubPlace>
+                <date>2026</date>
+                <availability status="free">
+                    <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/"/>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="editions">
+                    <title> Acta Maximiliani</title>
+                    <date>295</date>
+                    <respStmt>
+                        <resp> Actes et passions des martyrs militaires africains</resp>
+                        <persName>Paul Mattei</persName>
+                    </respStmt>
+                    <pubPlace>Paris</pubPlace>
+                    <publisher>Les Éditions du Cerf</publisher>
+                    <date>2020</date>
+                </bibl>
+
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="section">
+                <head type="title_section">Extrait 1, p. 120-123</head>
+                <p xml:lang="la">« <persName>Fabianus Victor</persName> timonarius est constitutus cum <persName>Valeriano Quitiano</persName>
+                    praeposito Caesariensi et cum bono tirone <persName>Maximilianum</persName> <emph>filium</emph> <persName>Victoris</persName>, quoniam
+                    probabilis est, rogo ut incumetur."</p>
+                <p xml:lang="fr">« Fabianus Victor, agent de recrutement, est présent avec
+                    Valerianus Quintianus, officier impérial, et avec un excellent conscrit :
+                    Maximilien, fils de Victor, dont je demande, parce qu'il est bon pour le
+                    service, qu'on le passe à la toise."</p>
+            </div>
+            <div type="section">
+                <head type="title_section">Extrait 2, p. 124-125 </head>
+                <p xml:lang="la"><persName>Dion</persName> proconsul dixit : « Quis tibi hoc persuasit ?" <persName>Maximilianus</persName>
+                    respondit : « Animus meus et is qui me uocauit." <persName>Dion</persName> ad <persName>Victorem</persName> <emph>patrem</emph> eius
+                    dixti « Consiliare <emph>filium</emph> tumm." <persName>Victor</persName> respondit : « Ipse scit, habet consilium
+                    suum, quid illi expediat."</p>
+                <p xml:lang="fr">Le proconsul Dion dit ; « Qui t'a mis cette idée dans la tête ? "
+                    Maximilien répondit : « Ma volonté, et celui qui m'a appelé." Dion dit à Victor,
+                    le père de Masimilien : « Raisonne ton fils." Victor répondit : « Il a sa
+                    raison, il sait bien ce qu'il a à faire. "</p>
+            </div>
+        </body>
+    </text>
+</TEI>
