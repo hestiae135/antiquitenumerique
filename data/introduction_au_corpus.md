@@ -89,13 +89,54 @@ Comment les relations familiales (mariage, virginité, maternité, paternité, f
 ## Limites et précautions
 
 - **Déséquilibre documentaire** : Augustin représente 59 % des références ; toute comparaison quantitative entre auteurs est donc biaisée par l'ampleur de son oeuvre et le choix des extraits.
-- **Dates incertaines** : certaines datations du corpus sont approximatives (Cyprien sans année, sermons d'Augustin « < 416 », « 417 ou 395 ») ; la chronologie fine doit être vérifiée dans les introductions des éditions Sources Chrétiennes citées.
+- **Dates incertaines** : certaines datations du corpus sont approximatives (Cyprien sans année, sermons d'Augustin « < 416 », « 417 ou 395 »).
 - **La Passion de Salsa** est datée de 374 dans le corpus mais relève d'une tradition hagiographique plus tardive ; à traiter à part si l'on veut une chronologie strictement antique.
-- Le classement en axes (« lien », « manière de vivre », « bouleverser ») repose sur l'annotation manuelle du corpus ; quelques lignes du tableau général n'ont pas d'axe renseigné.
 
-## Pistes pour la suite
+## Pour aller plus loin 
+### Ouvrages généraux et manuels
+- ARMOGATHE (J.-R., dir.), Histoire générale du christianisme, vol. 1, Des origines au XVe siècle, Paris, PUF/Quadrige, 2010.
+- ARIÈS (P.), DUBY (G.), Histoire de la vie privée, t. 1, De l'Empire romain à l'an mil, Paris, Le Seuil, 1999.
+- BASLEZ (M.-F.), L'Église à la maison : histoire des premières communautés chrétiennes, Ier-IIIe siècles, Paris, Salvator, 2021.
+- BROWN (P.), Le monde de l'Antiquité tardive de Marc Aurèle à Mahomet, Bruxelles, Éditions de l'Université de Bruxelles, 2011 (1re éd. London, Thames & Hudson, 1971).
+- BROWN (P.), L'essor du christianisme occidental : triomphe et diversité 200-1000, Paris, Le Seuil, 1997.
+- CARRIÉ (J.-M.), ROUSSELLE (A.), L'Empire romain en mutation des Sévères à Constantin (192-337), Paris, Le Seuil, 1999.
+- DECRET (F.), Le christianisme en Afrique du Nord ancienne, Paris, Le Seuil, 1996.
+- INGLEBERT (H.), DESTEPHEN (S.), DUMÉZIL (B.), Le problème de la christianisation du monde antique, Paris, Picard, 2010.
+- LEPELLEY (C.), Aspects de l'Afrique romaine : les cités, la vie rurale, le christianisme, Bari, Edipuglia, 2001.
+- MANDOUZE (A.), Prosopographie chrétienne du Bas-Empire, 1. Prosopographie de l'Afrique chrétienne (303-533), Paris, CNRS Éditions, 1982.
+- MARAVAL (P.), Actes et Passions des martyrs chrétiens des premiers siècles, Paris, Le Cerf, 2010.
+- MUSURILLO (H.), The Acts of the Christian Martyrs, Oxford, Clarendon Press, 1972.
+- VEYNE (P.), Comment notre monde est devenu chrétien, Paris, Albin Michel, 2007.
+### Mariage
+- BERROUARD (M.-F.), « Saint Augustin et l'indissolubilité du mariage : l'évolution de sa pensée », Studia Patristica, XI, 1972, p. 291-306.
+- MATHON (G.), Le mariage des chrétiens, des origines au Concile de Trente, Tournai, Desclée, 1993.
+- PRIEUR (J.-M.), « L'éthique sexuelle et conjugale des chrétiens des premiers siècles et ses justifications », Revue d'histoire et de philosophie religieuses, 82e année, no 3, 2002, p. 267-282.
+- TURCAN (M.), « Le mariage en question ? Ou les avantages du célibat selon Tertullien », dans Mélanges offerts à Pierre Boyancé, Rome, ÉFR, 1974, p. 711-720.
+### Continence
+- PRIEUR (J-M) « L’éthique sexuelle et conjugale des chrétiens des premiers siècles et ses justifications », dans Revue d'histoire et de philosophie religieuses, 82e année n°3, Juillet-Septembre 2002, p. 267-282.
+- FOUCAULT (M.), Histoire de la sexualité, t. 4, Les aveux de la chair, Paris, Gallimard, 2018.
+- BROWN (P.), Le renoncement à la chair. Virginité, célibat et continence dans le christianisme primitif, Paris, Gallimard, 1995.
+### Conversion
+- BOISSON (D.), PINTO-MATHIEU (E., éds.), La conversion, Rennes, PUR, 2014.
+- BODIN (A.), « La conversion au christianisme comme articulation des dynamiques individuelles et collectives (IIIe-Ve siècle) », Cahiers d'Études du Religieux, 2011.
+- FREDOUILLE (J.-C.), Tertullien et la conversion de la culture antique, Paris, Études augustiniennes, 1972.
+- LANE FOX (R.), Augustine: Conversions and Confessions, Londres, Penguin, 2016.
+- PASQUIER (A.), « Itinéraires de conversion dans le christianisme ancien », Cahiers d'études du religieux, 2011.
+- FREYBURGER (G.), PERNOT (L.), Du héros païen au saint chrétien, Paris, Études augustiniennes, 1997.
+### Maternité
+- CLARK (G.), Monica: An Ordinary Saint, Oxford, OUP, 2015.
+- FIALON (S.), HAMDOUNE (C.), « L'image de la femme africaine dans les Passions : réalités sociales et élaboration d'un modèle chrétien », Antiquités africaines, 45, 2009, p. 139-152.
+### Sororité / fraternité
+- JOSHEL (S. R.), MURNAGHAN (S., éds.), Women and Slaves in Greco-Roman Culture: Differential Equations, Routledge, 1998.
+- LAURENCE (P.), « Proba, Juliana et Démétrias : le christianisme des femmes de la gens Anicia », Revue d'Études Augustiniennes et Patristiques, 48/1, 2002, p. 131-163.
+- RAMBAUX (C.), « Le jugement de Tertullien sur les femmes », Vita Latina, 122, 1991, p. 2-20.
+- STARK (R.), « Reconstructing the Rise of Christianity: The Role of Women », Sociology of Religion, 56/3, 1995, p. 229-244.
+Paternité
+- SALLER (R. P.), « Familia, Domus, and the Roman Conception of the Family », Phoenix, 38/4, 1984, p. 336-355.
+- TODD (E.), L'origine des systèmes familiaux, Paris, Gallimard, 2024.
+### Virginité
+- FAIVRE (A.), « Dieu a-t-il créé la femme voilée ? Du voile des vierges en particulier et de toutes les femmes en général : quelle histoire ? », Revue des Sciences Religieuses, 77, 2003, p. 85-96.
+- LAMBIN (R.), « Paul et le voile des femmes », Clio. Femmes, Genre, Histoire, 2, 1995.
+- TURCAN (M.), « Être femme selon Tertullien », Vita Latina, 119, 1990, p. 15-21.
 
-1. Vérifier la datation de chaque occurrence de Cyprien (plusieurs lignes sont sans année) pour consolider la chronologie interne.
-2. Croiser l'axe « bouleverser le lien » avec les types d'ouvrage : hypothèse à tester, les traités polémiques « bouleversent », les lettres et sermons « réparent ».
-3. Ajouter le vocabulaire latin exact (maternitas, pietas, caritas fraterna…) pour distinguer le lexique du concept.
-4. Explorer le couple virginité/mariage comme continuum chez Augustin (De bono coniugali ch. 17-23, De sancta virginitate ch. 7-16) où le corpus concentre ses citations.
+
