@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Passion de Marien, Jacques et leurs compagnons</title>
+                <author>inconnu</author>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Marianne Ollivier</publisher>
+                <pubPlace>Lyon</pubPlace>
+                <date>2026</date>
+                <availability status="free">
+                    <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/"/>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="editions">
+                    <title> Passion de Marien, Jacques et leurs compagnons</title>
+                    <date>v. 259-260</date>
+                    <respStmt>
+                        <resp> Actes et passions des martyrs chrétiens des premiers siècles</resp>
+                        <persName>Pierre Maraval</persName>
+                    </respStmt>
+                    <pubPlace>Paris</pubPlace>
+                    <publisher>Les Éditions du Cerf</publisher>
+                    <date>2010</date>
+                </bibl>
+
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="section">
+                <head type="title_section">Extrait 1, p.227</head>
+                <p xml:lang="la">His peractis, Machabaeico gaudio <persName>Mariani mater</persName> exultans et passione
+                    perfecte iam secura de <emph>filio</emph>, non illi tantum coeperat, sed et sibi, quae tale
+                    pignus ediderat, gratulari. Conplectebatur in <emph>filii</emph> corpore suorum viscerum
+                    gloriam, et in ipsa cervicis vulnera frequens | osculum pietas religiosa
+                    figenat. O te merito <persName>Mariam</persName> ! o te beatam et <emph>filio</emph> tuo, <emph>mater</emph>, et nomine ! quis
+                    in ea tanti vocabuli felicitatem aliquando credat errasse, quam sic uteris sui
+                    fetus ornavit ? inaestimabilis vere Dei omnipotentis et Christi eius in suos
+                    misericordia, qui fidentes in suuo. nomen non solum gratiae dignatione
+                    confortat, sed et sanguinis redemptione vivificat. nam quis digna aestimatione
+                    possit eius beneficia metiri ? qui in hoc quoque <emph>paterna</emph> indulgentia semper
+                    operatur, ut in nos et hoc ipsum, quod in nostro sanguine rependi credimus,
+                    conferatur ab omnipotente Deo, cui est gloria in saecula saeculorum. Amen</p>
+                <p xml:lang="fr"> Au terme de tout cela, la mère de Marien, exultant d'une joie
+                    comme celle de la mère des Maccabées, maintenant sure de son fils, dont la
+                    passion était achevée, commença à se féliciter non seulement du bonheur de
+                    celui-ci, mais aussi du sien propre, elle qui avait eu un tel fils. Dans le
+                    corps de son fils, elle embrassait la gloire de son sein, et sa religieuse piété
+                    s’attachait aux blessures de sa tête en leur donnant de fréquents baisers. O toi
+                    qui mérites le nom de Marie, ô toi, mère, bénie !et en ton fils, et en ton nom !
+                    Qui pourrait penser que la bénédiction de porter un tel nom ait pu être une
+                    duperie, quand un tel fruit avait orné son sein ? Inestimable vaut est la
+                    miséricorde envers les siens du Dieu tout-puissant et de son Fils, qui non
+                    seulement réconforte par le don de sa grâce mais vivifie par le sang de sa
+                    rédemption ! Qui peut mesurer ses bienfaits à leur juste valeur ? En cela aussi
+                    agit la miséricorde paternelle pour ce que nous croyons mériter par notre propre
+                    sang soit rapporté au Dieu tout-puissant, à qui soit la gloire pour les siècles
+                    des siècles. Amen.</p>
+            </div>
+        </body>
+    </text>
+</TEI>
