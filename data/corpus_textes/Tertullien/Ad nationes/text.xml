@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-stylesheet type="text/css" href="null"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Ad nationes</title>
+                <author>Tertullien</author>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Marianne Ollivier</publisher>
+                <pubPlace>Lyon</pubPlace>
+                <date>2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="editions">
+                    <title>Ad nationes</title>
+                    <respStmt>
+                        <resp>édition</resp>
+                        <persName>J-G. Ph. Borleffs</persName>
+                    </respStmt>
+                    <publisher>Migne</publisher>
+                    <date>1954</date>
+                    <series><title>Corpus Christianorum Series Latina 1 </title></series>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="section">
+                <head type="title_section">Extrait 1, p.95-96</head>
+                <p xml:lang="la">Scio <emph>maritum</emph> unum atque alium, anxium retro de <emph>uxoris</emph> suae moribus,
+                    qui ne mures quidem in cubiculum inrepentes sine gemitu suspicionis sustinebat,
+                    comperta causa nouae sedulitatis et inusitatae captiuitatis omnem <emph>uxori</emph>
+                    patientiam obtulisse, negasse zelotypum, maluisse lupae quam Christianae
+                    <emph>maritum</emph>; ipsi suam licuit in peruersum de mutare naturam, <emph>mulieri</emph> non permisit
+                    in melius reformari. <emph>Pater</emph> <emph>filium</emph>, de quo queri desierat, exheredauit; dominus
+                    seruum, quem praeterea necessarium senvserat, in ergastulum dedit : simul quis
+                    intellexerit Christianum, mauult nocentem. Nam et ipsa per se traducitur
+                    disciplina nec aliunde prodimur quam de bono nostro. Sic et mali de suo malo
+                    radiant ? Aut nos soli contra instituta naturae pessimi de bono denotamur ? Quid
+                    enim insigne praeferimus, nisi primam sapientiam, qua friuola humanae manus
+                    opera non adoramus; <emph>abstinentiam</emph>, qua ab alieno temperamus; <emph>pudicitiam</emph> quam nec
+                    oculis contaminamus; misericordiam, qua super indigentes flectimur; ipsam
+                    ueritatem, qua offendimus, ipsam libertatem, pro qua mori nouimus ? Qui uult
+                    intellegere, qui sint Christiani, istis indicibus utatur necesse est.</p>
+                <p xml:lang="fr">Je connais plusieurs époux, tellement inquiets de la vertu de leurs
+                    femmes, qu'ils ne pouvaient entendre les rats trotter dans l'appartement sans
+                    frémir et se livrer à leurs soupçons. Ils n'eurent pas plutôt découvert la cause
+                    d'une régularité, nouvelle pour eux, et d'une assiduité sans exemple jusque-là,
+                    qu'ils leur offrirent toute espèce de liberté, et promirent de n'être plus
+                    jaloux à l'avenir, aimant mieux, avoir pour femme une prostituée qu'une
+                    chrétienne. À eux, il était permis de devenir plus mauvais ; à leurs femmes, il
+                    n'était pas permis de devenir meilleures. Ailleurs, un père déshérita un fils
+                    dont les désordres ne lui donnaient plus aucun sujet de plainte. Un maître jeta
+                    dans les fers un esclave dont il ne pouvait se passer auparavant. Aussitôt que
+                    l'on découvre un Chrétien, on aimerait mieux un coupable. En effet, notre
+                    discipline se manifeste par elle-même, et nous ne sommes trahis que par nos
+                    vertus. Lorsque les méchants s'accusent par leur perversité, pourquoi donc
+                    faut-il que nous seuls, contrairement aux lois de la nature, nous soyons réputés
+                    les plus pervers des hommes par notre innocence ? Par quel signe caractéristique
+                    nous distinguons-nous, en effet, de tous les autres, si ce n'est par la sagesse
+                    primordiale qui nous défend d'adorer comme des dieux les ouvrages sortis des
+                    mains de l'homme; par cette modération en vertu de laquelle nous nous abstenons
+                    du bien d'autrui; par cette pudeur qui nous interdit même la souillure du
+                    regard, par cette miséricorde qui nous porte à la compassion pour les indigents;
+                    par cette vérité, elle-même, qui nous rend si odieux; par |473 cette liberté
+                    pour laquelle nous savons mourir? Voulez-vous connaître les Chrétiens ? Appelez
+                    devant vous ces témoins.</p>
+             </div>
+        </body>
+    </text>
+</TEI>
+
