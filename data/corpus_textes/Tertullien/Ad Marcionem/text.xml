@@ -12,10 +12,14 @@
                 <publisher>Marianne Ollivier</publisher>
                 <pubPlace>Lyon</pubPlace>
                 <date>2026</date>
+                <availability status="free">
+                    <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/"/>
+                </availability>
             </publicationStmt>
             <sourceDesc>
                 <bibl type="editions">
                     <title>Contre Marcion </title>
+                    <date>207-213</date>
                     <respStmt>
                         <resp>édition</resp>
                         <persName>R. Braun </persName>
