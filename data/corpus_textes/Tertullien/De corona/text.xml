@@ -12,10 +12,14 @@
                 <publisher>Marianne Ollivier</publisher>
                 <pubPlace>Lyon</pubPlace>
                 <date>2026</date>
+                <availability status="free">
+                    <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/"/>
+                </availability>
             </publicationStmt>
             <sourceDesc>
                 <bibl type="editions">
                     <title>De corona</title>
+                    <date>217-222</date>
                     <respStmt>
                         <resp>traduction</resp>
                         <persName>M. Charpentier</persName>
