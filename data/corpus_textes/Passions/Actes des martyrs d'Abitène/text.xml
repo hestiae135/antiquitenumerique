@@ -13,6 +13,7 @@
                 <pubPlace>Lyon</pubPlace>
                 <date>2026</date>
                 <availability status="free">
+                    <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/"/>
                 </availability>
             </publicationStmt>
             <sourceDesc>
