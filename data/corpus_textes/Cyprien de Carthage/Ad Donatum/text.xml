@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-stylesheet type="text/css" href="null"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
     <teiHeader>
         <fileDesc>
@@ -10,6 +12,9 @@
                 <publisher>Marianne Ollivier</publisher>
                 <pubPlace>Lyon</pubPlace>
                 <date>2026</date>
+                <availability status="free">
+                    <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/"/>
+                </availability>
             </publicationStmt>
             <sourceDesc>
                 <bibl type="editions">
