@@ -12,16 +12,26 @@
                 <publisher>Marianne Ollivier</publisher>
                 <pubPlace>Lyon</pubPlace>
                 <date>2026</date>
+                <availability status="free">
+                    <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/"/>
+                </availability>
             </publicationStmt>
             <sourceDesc>
                 <bibl type="editions">
                     <title>La Cité de Dieu</title>
+                    <date>417-426</date>
                     <respStmt>
                         <resp>édition</resp>
                         <persName>J. Perret, P. Labriolle</persName>
                     </respStmt>
                     <publisher>Classiques Garnier</publisher>
                     <date>2025</date>
+                </bibl>
+                <bibl type="translations">
+                    <title>Œuvres complètes de Saint Augustin</title>
+                    <editor role="translator">M. Poujoulat, M. l’abbé Raulx</editor>
+                    <pubPlace>Bar-Le-Duc</pubPlace>
+                    <date>1864-1872</date>
                 </bibl>
             </sourceDesc>
         </fileDesc>
@@ -113,30 +123,31 @@
                     soumis à Dieu. Mais enfin il est toujours vrai de dire qu’il y a moins de honte
                     pour lui à être son propre vainqueur, de quelque manière que ce soit, que d’être
                     vaincu par son propre corps, lequel, outre l’infériorité de sa nature, n’a de
-                    vie que ce que l’esprit lui en communique. La chasteté est sauve toutefois, tant
-                    que la volonté retient les autres membres sans lesquels ceux que la
-                    concupiscence excite en dépit de nous ne peuvent accomplir leur action. C’est
-                    cette résistance, c’est ce combat entre la concupiscence et la volonté qui
-                    n’auraient point eu lieu dans le paradis sans le péché; tous les membres du
-                    corps y eussent été entièrement soumis à l’esprit. Ainsi le champ de la
-                    génération 1 eût été ensemencé par les organes destinés à cette fin, de même que
-                    la terre reçoit les semences que la main y répand; et tandis qu’à cette heure la
-                    pudeur m’empêche de parler plus ouvertement de ces matières, et m’oblige de
-                    ménager les oreilles chastes, nous aurions pu en discourir librement dans le
-                    paradis, sans craindre de donner de mauvaises pensées; il n’y aurait point même
-                    eu de paroles déshonnêtes, et tout ce que nous aurions dit de ces parties aurait
-                    été aussi honnête que ce que nous disons des autres membres du corps. Si donc
-                    quelqu’un lit ceci avec des sentiments peu chastes, qu’il accuse la corruption
-                    de l’homme, et non sa nature; qu’il condamne l’impureté de son cœur, et non les
-                    paroles dont la nécessité nous oblige de nous servir et que les lecteurs chastes
-                    nous pardonneront aisément, jusqu’à ce que nous ayons terrassé l’infidélité sur
-                    le terrain où elle nous a conduit. Celui qui n’est point scandalisé d’entendre
-                    saint Paul parler de l’impudicité monstrueuse de ces femmes « qui changeaient
-                    l’usage qui est selon la nature en un autre qui est contre la nature 1 », lira
-                    tout ceci sans scandale, alors surtout que sans parler , comme fait saint Paul ,
-                    de cette abominable infamie , mais nous bornant à expliquer selon notre pouvoir
-                    ce qui se passe dans la génération des enfants, nous évitons, à son exemple,
-                    toutes les paroles déshonnêtes.</p>
+                    vie que ce que l’esprit lui en communique.</p>
+                <p xml:lang="fr">La chasteté est sauve toutefois, tant que la volonté retient les
+                    autres membres sans lesquels ceux que la concupiscence excite en dépit de nous
+                    ne peuvent accomplir leur action. C’est cette résistance, c’est ce combat entre
+                    la concupiscence et la volonté qui n’auraient point eu lieu dans le paradis sans
+                    le péché; tous les membres du corps y eussent été entièrement soumis à l’esprit.
+                    Ainsi le champ de la génération 1 eût été ensemencé par les organes destinés à
+                    cette fin, de même que la terre reçoit les semences que la main y répand; et
+                    tandis qu’à cette heure la pudeur m’empêche de parler plus ouvertement de ces
+                    matières, et m’oblige de ménager les oreilles chastes, nous aurions pu en
+                    discourir librement dans le paradis, sans craindre de donner de mauvaises
+                    pensées; il n’y aurait point même eu de paroles déshonnêtes, et tout ce que nous
+                    aurions dit de ces parties aurait été aussi honnête que ce que nous disons des
+                    autres membres du corps. Si donc quelqu’un lit ceci avec des sentiments peu
+                    chastes, qu’il accuse la corruption de l’homme, et non sa nature; qu’il condamne
+                    l’impureté de son cœur, et non les paroles dont la nécessité nous oblige de nous
+                    servir et que les lecteurs chastes nous pardonneront aisément, jusqu’à ce que
+                    nous ayons terrassé l’infidélité sur le terrain où elle nous a conduit. Celui
+                    qui n’est point scandalisé d’entendre saint Paul parler de l’impudicité
+                    monstrueuse de ces femmes « qui changeaient l’usage qui est selon la nature en
+                    un autre qui est contre la nature 1 », lira tout ceci sans scandale, alors
+                    surtout que sans parler , comme fait saint Paul , de cette abominable infamie ,
+                    mais nous bornant à expliquer selon notre pouvoir ce qui se passe dans la
+                    génération des enfants, nous évitons, à son exemple, toutes les paroles
+                    déshonnêtes.</p>
             </div>
             <div type="section">
                 <head type="title_section">Liber XIX, Chapitre 14</head>
