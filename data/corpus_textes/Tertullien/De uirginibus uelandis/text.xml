@@ -10,10 +10,14 @@
                 <publisher>Marianne Ollivier</publisher>
                 <pubPlace>Lyon</pubPlace>
                 <date>2026</date>
+                <availability status="free">
+                    <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/"/>
+                </availability>
             </publicationStmt>
             <sourceDesc>
                 <bibl type="editions">
                     <title>Le voile des vierges </title>
+                    <date>211</date>
                     <respStmt>
                         <resp>édition</resp>
                         <persName>Eva Schulz-Flügel, Paul Mattei </persName>
