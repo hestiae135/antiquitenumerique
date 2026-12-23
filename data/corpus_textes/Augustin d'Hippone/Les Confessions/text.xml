@@ -12,10 +12,14 @@
                 <publisher>Marianne Ollivier</publisher>
                 <pubPlace>Lyon</pubPlace>
                 <date>2026</date>
+                <availability status="free">
+                    <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/"/>
+                </availability>
             </publicationStmt>
             <sourceDesc>
                 <bibl type="editions">
                     <title>Confessiones, Les Confessions</title>
+                    <date>397-400</date>
                     <respStmt>
                         <resp>édition</resp>
                         <persName>P. Labriolle</persName>
