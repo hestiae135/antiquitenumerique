@@ -12,10 +12,14 @@
                 <publisher>Marianne Ollivier</publisher>
                 <pubPlace>Lyon</pubPlace>
                 <date>2026</date>
+                <availability status="free">
+                    <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/"/>
+                </availability>
             </publicationStmt>
             <sourceDesc>
                 <bibl type="editions">
                     <title>Ad nationes</title>
+                    <date>197</date>
                     <respStmt>
                         <resp>édition</resp>
                         <persName>J-G. Ph. Borleffs</persName>
@@ -73,4 +77,3 @@
         </body>
     </text>
 </TEI>
-
