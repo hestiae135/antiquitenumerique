@@ -5,24 +5,30 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>De exhortatione castitatis</title>
+                <title>De monogamia</title>
                 <author>Tertullien</author>
             </titleStmt>
             <publicationStmt>
                 <publisher>Marianne Ollivier</publisher>
                 <pubPlace>Lyon</pubPlace>
                 <date>2026</date>
+                <availability status="free">
+                    <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/"/>
+                </availability>
             </publicationStmt>
             <sourceDesc>
                 <bibl type="editions">
-                    <title>Exhortation à la chasteté </title>
+                    <title>Le Mariage unique </title>
+                    <date>213-217</date>
                     <respStmt>
                         <resp>édition</resp>
-                        <persName>C. Moreschini, J-C. Fredouille </persName>
+                        <persName>P. Mattei </persName>
                     </respStmt>
                     <publisher>Cerf</publisher>
-                    <date>1985</date>
-                    <series><title>Sources Chrétiennes</title></series>
+                    <date>1988</date>
+                    <series>
+                        <title>Sources Chrétiennes</title>
+                    </series>
                 </bibl>
             </sourceDesc>
         </fileDesc>
@@ -30,22 +36,168 @@
     <text>
         <body>
             <div type="section">
-                <head type="title_section">Extrait 1, p.110-111</head>
-                <p xml:lang="la">Praetendimus necessitates adminiculo: domum administrandam,
-                    <emph>familiam</emph> regendam, loculos, claues custodiendas, lanificium dispensandum, uictum
-                    procurandum, curas comminuendas. Scilicet solis <emph>maritorum</emph> domibus bene est.
-                    Perierunt caelibum <emph>familiae</emph>, res spadonum, fortunae militum aut peregrinantium
-                    sine <emph>uxoribus</emph>.</p>
-                <p xml:lang="fr">Nous mettons en avant la nécessité d'être aidés : administration de
-                    la maison, direction des esclaves, garde des coffres et des clefs, répartition
-                    du travail de la laine, soin de la nourriture, partage des soucis. Apparemment
-                    que tout ne va bien que dans les maisons des hommes mariés ! Et c'est une
-                    catastrophe pour les esclaves des célibataires, les biens des eunuques, la
-                    fortune des soldats ou des voyageurs sans épouses ! Ne sommes-nous pas aussi des
-                    soldats, et d'une discipline d'autant plus sévère que nous le sommes d'un
-                    empereur plus grand ? Ne sommes-nous pas aussi des voyageurs en ce siècle ?
-                    Pourquoi, toi qui es chrétien, t'es-tu mis dans une telle situation que tu ne
-                    puisses rester sans épouse ?</p>
+                <head type="title_section">Extrait 1, p.133-135</head>
+                <p xml:lang="la">Penes nos autem, quos spiritales merito dici facit spiritalium
+                    charismatum agnitio, <emph>continentia</emph> religiosa est cum licentia
+                    uerecunda, ambae cum creatore sunt : <emph>continentia</emph> legem
+                        <emph>nuptiarum</emph> honorat, licentia temperat ; illa non cogitur, ista
+                    regitur ; illa arbitrium habet, haec modum. Vnum <emph>matrimonium</emph>
+                    nouimus, sicut unum Deum. Magis honorem refert lex <emph>nuptiarum</emph> ubi
+                    habet et <emph>pudorem</emph>.</p>
+                <p xml:lang="fr">Mais chez nous, qu'à bon droit on appelle « spirituels » parce que
+                    nous reconnaissons les charismes de l'Esprit, une continence fidèle à la vraie
+                    religion va de pair avec une licence pleine de discrétion, et toutes les deux
+                    demeurent auprès de Dieu : la continence honore la loi du mariage, la licence se
+                    modère ; la première n'est pas imposée, la seconde est réglée ; l'une conserve
+                    la liberté, l'autre la mesure. Nous ne connaissons qu'un seul mariage, comme
+                    nous n'avons qu'un seul Dieu. La loi du mariage comporte plus d'honneur,
+                    lorsqu'elle conserve aussi la pudeur.</p>
+            </div>
+            <div type="section">
+                <head type="title_section">Extrait 2, p.172-174</head>
+                <p xml:lang="la">Ideoque abstulit repudium, quod ab initio non fuit, ut quod ab
+                    initio fuit muniat, duorum in unam <emph>carnem</emph> perseuerantiam, ne
+                    necessitas uel occasio tertiae concarnationis irrumpat, et soli causae
+                    permittens <emph>repudium</emph>, si forte praeuenerit cui praecauetur. Adeo
+                    autem repudium a primordio non fuit, ut apud Romanos post annum sexcentesimum
+                    Vrbis conditae id genus duritiae commissum denotetur. Sed illi etiam non
+                    repudiantes <emph>adulteria</emph> commiscent. Nobis, et si repudiemus, ne
+                        <emph>nubere</emph> quidem licebit. </p>
+                <p xml:lang="fr">Et c’est pourquoi il a supprimé le divorce, qui n'existait pas au
+                    commencement, de manière à restaurer ce qui était au commencement, la
+                    persévérance de deux êtres en une seule chair, afin que l'intrusion d'une
+                    troisième chair par nécessité ou par prétexte ne se produise pas ; et il ne
+                    permet le divorce que pour une seule raison, lorsque, d'aventure, l'adultère,
+                    contre lequel il prend ces précautions, est inopinément survenu. 8. La preuve
+                    que le divorce n'exista pas à l'origine, c'est que chez les Romains, on ne
+                    relève ce genre de dureté que six cents ans après la fondation de la Ville. Mais
+                    eux, même sans divorcer, mêlent adultère et mariage ; nous, quand même nous
+                    divorcerions, nous n'aurons pas le droit de nous remarier.</p>
+            </div>
+            <div type="section">
+                <head type="title_section">Extrait 3, p.193-195</head>
+                <p xml:lang="la">Igitur si mortificari nos iubet legi per corpus Christi, quod
+                    est ecclesia, quae spiritu nouitatis constat, non per litteram uetustatis, id
+                    est legis, auferens te a lege, quae non tenet <emph>uxorem</emph> <emph>marito</emph> defuncto, quominus
+                    alii <emph>uiro</emph> fiat, ad contrariam te redigit condicionem, ne amisso <emph>uiro</emph> nubas,
+                    quantumque non deputareris <emph>adultera</emph> facta alteri <emph>uiro</emph> post mortem <emph>mariti</emph>, si
+                    adhuc in lege agere deberes, tanto ex diuersitate condicionis <emph>adulterii</emph> te
+                    praeiudicat post mortem <emph>mariti</emph> alii nubentem ; quia iam mortificata es legi, non
+                    potest tibi licere, cum recessisti ab ea apud quam tibi licebat.</p>
+                <p xml:lang="fr">3 . Donc l'Apôtre nous ordonne de nous laisser mettre à mort à la
+                    Loi par « le corps du Christ, qui est l'Église », laquelle se maintient par
+                    l'esprit de nouveauté, non par la lettre de vétusté, je veux dire de la Loi. De
+                    la sorte, en te soustrayant à la loi qui ne lie pas la femme à son époux défunt
+                    et ne l'empêche pas de se remarier, il te ramène à la disposition contraire et
+                    te défend le mariage après la perte de ton mari ; ainsi dans l'exacte mesure où
+                    tu ne serais pas coupable d'adultère en te remariant après la mort de ton époux,
+                    au cas où tu devrais vivre encore sous la Loi, d'avance, vu la différence des
+                    dispositions, Paul dresse contre toi ce chef d'accusation, si tu te remaries
+                    après la mort de cet époux ; parce que désormais, tu t'es laissé mettre à mort à
+                    la Loi, il ne t'est plus permis d'agir ainsi : tu t'es séparée de cette Loi qui
+                    te le permettait.</p>
+            </div>
+        </body>
+    </text>
+</TEI>
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-stylesheet type="text/css" href="null"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>De monogamia</title>
+                <author>Tertullien</author>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Marianne Ollivier</publisher>
+                <pubPlace>Lyon</pubPlace>
+                <date>2026</date>
+                <availability status="free">
+                    <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/"/>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="editions">
+                    <title>Le Mariage unique </title>
+                    <date>213-217</date>
+                    <respStmt>
+                        <resp>édition</resp>
+                        <persName>P. Mattei </persName>
+                    </respStmt>
+                    <publisher>Cerf</publisher>
+                    <date>1988</date>
+                    <series>
+                        <title>Sources Chrétiennes</title>
+                    </series>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="section">
+                <head type="title_section">Extrait 1, p.133-135</head>
+                <p xml:lang="la">Penes nos autem, quos spiritales merito dici facit spiritalium
+                    charismatum agnitio, <emph>continentia</emph> religiosa est cum licentia
+                    uerecunda, ambae cum creatore sunt : <emph>continentia</emph> legem
+                        <emph>nuptiarum</emph> honorat, licentia temperat ; illa non cogitur, ista
+                    regitur ; illa arbitrium habet, haec modum. Vnum <emph>matrimonium</emph>
+                    nouimus, sicut unum Deum. Magis honorem refert lex <emph>nuptiarum</emph> ubi
+                    habet et <emph>pudorem</emph>.</p>
+                <p xml:lang="fr">Mais chez nous, qu'à bon droit on appelle « spirituels » parce que
+                    nous reconnaissons les charismes de l'Esprit, une continence fidèle à la vraie
+                    religion va de pair avec une licence pleine de discrétion, et toutes les deux
+                    demeurent auprès de Dieu : la continence honore la loi du mariage, la licence se
+                    modère ; la première n'est pas imposée, la seconde est réglée ; l'une conserve
+                    la liberté, l'autre la mesure. Nous ne connaissons qu'un seul mariage, comme
+                    nous n'avons qu'un seul Dieu. La loi du mariage comporte plus d'honneur,
+                    lorsqu'elle conserve aussi la pudeur.</p>
+            </div>
+            <div type="section">
+                <head type="title_section">Extrait 2, p.172-174</head>
+                <p xml:lang="la">Ideoque abstulit repudium, quod ab initio non fuit, ut quod ab
+                    initio fuit muniat, duorum in unam <emph>carnem</emph> perseuerantiam, ne
+                    necessitas uel occasio tertiae concarnationis irrumpat, et soli causae
+                    permittens <emph>repudium</emph>, si forte praeuenerit cui praecauetur. Adeo
+                    autem repudium a primordio non fuit, ut apud Romanos post annum sexcentesimum
+                    Vrbis conditae id genus duritiae commissum denotetur. Sed illi etiam non
+                    repudiantes <emph>adulteria</emph> commiscent. Nobis, et si repudiemus, ne
+                        <emph>nubere</emph> quidem licebit. </p>
+                <p xml:lang="fr">Et c’est pourquoi il a supprimé le divorce, qui n'existait pas au
+                    commencement, de manière à restaurer ce qui était au commencement, la
+                    persévérance de deux êtres en une seule chair, afin que l'intrusion d'une
+                    troisième chair par nécessité ou par prétexte ne se produise pas ; et il ne
+                    permet le divorce que pour une seule raison, lorsque, d'aventure, l'adultère,
+                    contre lequel il prend ces précautions, est inopinément survenu. 8. La preuve
+                    que le divorce n'exista pas à l'origine, c'est que chez les Romains, on ne
+                    relève ce genre de dureté que six cents ans après la fondation de la Ville. Mais
+                    eux, même sans divorcer, mêlent adultère et mariage ; nous, quand même nous
+                    divorcerions, nous n'aurons pas le droit de nous remarier.</p>
+            </div>
+            <div type="section">
+                <head type="title_section">Extrait 3, p.193-195</head>
+                <p xml:lang="la">Igitur si mortificari nos iubet legi per corpus Christi, quod
+                    est ecclesia, quae spiritu nouitatis constat, non per litteram uetustatis, id
+                    est legis, auferens te a lege, quae non tenet <emph>uxorem</emph> <emph>marito</emph> defuncto, quominus
+                    alii <emph>uiro</emph> fiat, ad contrariam te redigit condicionem, ne amisso <emph>uiro</emph> nubas,
+                    quantumque non deputareris <emph>adultera</emph> facta alteri <emph>uiro</emph> post mortem <emph>mariti</emph>, si
+                    adhuc in lege agere deberes, tanto ex diuersitate condicionis <emph>adulterii</emph> te
+                    praeiudicat post mortem <emph>mariti</emph> alii nubentem ; quia iam mortificata es legi, non
+                    potest tibi licere, cum recessisti ab ea apud quam tibi licebat.</p>
+                <p xml:lang="fr">3 . Donc l'Apôtre nous ordonne de nous laisser mettre à mort à la
+                    Loi par « le corps du Christ, qui est l'Église », laquelle se maintient par
+                    l'esprit de nouveauté, non par la lettre de vétusté, je veux dire de la Loi. De
+                    la sorte, en te soustrayant à la loi qui ne lie pas la femme à son époux défunt
+                    et ne l'empêche pas de se remarier, il te ramène à la disposition contraire et
+                    te défend le mariage après la perte de ton mari ; ainsi dans l'exacte mesure où
+                    tu ne serais pas coupable d'adultère en te remariant après la mort de ton époux,
+                    au cas où tu devrais vivre encore sous la Loi, d'avance, vu la différence des
+                    dispositions, Paul dresse contre toi ce chef d'accusation, si tu te remaries
+                    après la mort de cet époux ; parce que désormais, tu t'es laissé mettre à mort à
+                    la Loi, il ne t'est plus permis d'agir ainsi : tu t'es séparée de cette Loi qui
+                    te le permettait.</p>
             </div>
         </body>
     </text>
