@@ -1,6 +1,6 @@
 # Prompt pour créer les fichier xml et markdown d'une partir du corpus* 
 
-## Création le 22 décembre 2026 pour le corpus d'augustin d'Hipppone en xml
+## Création le 22 décembre 2026 pour le corpus d'Augustin d'Hipppone en xml
 - **Claude Sonnet 5.6**
 - date : 22/12/2026
 - prompt : *document du corpus d'Augustin d'Hippone* : mise en forme du document en xml, séparation des oeuvres par fichier, mettre en <emph> les mots mis en avant par l'index et mettre <persName> pour le prénom de personnes
