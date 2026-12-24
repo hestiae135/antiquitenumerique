@@ -8,4 +8,4 @@
 # # Conversion le 22 décembre en markdown de l'ensemble du corpus 
 - **Claude Sonnet 5.6**
 - date : 22/12/2026
-- prompt : en prenant ces fichiers xml converti les en markdow avec en italique les éléments <emph> et en gras les éléments <persName>
+- prompt : *document du corpus en xml* en prenant ces fichiers xml converti les en markdow avec en italique les éléments <emph> et en gras les éléments <persName>
